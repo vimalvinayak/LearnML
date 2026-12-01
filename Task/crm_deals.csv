@@ -1,0 +1,1001 @@
+Deal_ID,Created_Date,Contact_Email,Region,Industry,Company_Size,Employees,Lead_Source,Plan,Seats,Discount_Pct,Website_Visits,Emails_Opened,Meetings_Count,Demo_Attended,Days_Since_Last_Contact,Competitor,Deal_Value,Deal_Stage,Converted
+D10779,2025-07-28,lead10779@example.com,North,IT,Small,26,Email Campaign,Starter,3,4,6,4,2,Yes,9,,33300,Closed Won,1
+D10335,2025-07-29,lead10335@example.com,West,IT,Small,26,Website,Starter,5,0,7,6,2,Yes,24,,43500,Closed Lost,0
+D10272,2025-08-26,lead10272@example.com,South,Education,Large,351,Social Media,Professional,87,2,7,1,1,Yes,10,,1293400,Closed Lost,0
+D10803,2025-08-21,lead10803@example.com,North,Finance,Small,33,Email Campaign,Starter,8,3,9,2,0,No,28,,67200,Closed Lost,0
+D10217,2025-05-12,lead10217@example.com,North,IT,Enterprise,2579,Cold Call,Enterprise,500,17,6,6,4,Yes,9,,15367100,Closed Lost,0
+D10409,2025-06-18,lead10409@example.com,South,Finance,Small,16,Website,Professional,3,5,7,3,3,No,30,Vendor A,53300,Closed Lost,0
+D10813,2025-03-29,lead10813@example.com,South,Retail,Medium,201,Cold Call,Enterprise,13,8,3,1,1,No,20,,377500,Closed Lost,0
+D10095,2025-08-17,lead10095@example.com,South,Finance,Small,27,Social Media,Professional,3,2,4,6,2,Yes,24,,52200,Closed Lost,0
+D10488,2025-06-26,lead10488@example.com,East,Finance,Small,21,Cold Call,Starter,5,4,5,6,0,No,16,,44700,Closed Lost,0
+D10171,2025-11-07,lead10171@example.com,West,Finance,Large,564,Referral,Professional,60,2,9,6,1,Yes,49,,835600,Closed Lost,0
+D10025,2025-04-14,lead10025@example.com,South,Manufacturing,Medium,111,Email Campaign,Starter,27,1,4,4,1,Yes,1,,221100,Closed Lost,0
+D10243,2025-12-29,lead10243@example.com,South,IT,Enterprise,1215,Referral,Enterprise,278,13,5,7,2,No,6,Vendor B,5794600,Closed Won,1
+D10543,2025-01-22,lead10543@example.com,North,Finance,Small,47,Email Campaign,Starter,4,4,2,3,0,Yes,2,Vendor C,40600,Closed Lost,0
+D10931,2025-11-12,lead10931@example.com,South,Healthcare,Medium,145,Social Media,Professional,14,9,8,3,1,No,1,,189100,Closed Won,1
+D10887,2025-02-03,lead10887@example.com,South,Finance,Enterprise,2684,Email Campaign,Enterprise,500,15,9,9,0,Yes,10,,10570900,Closed Lost,0
+D10427,2025-09-13,lead10427@example.com,South,Healthcare,Small,25,Email Campaign,Starter,3,2,6,4,1,No,31,Vendor C,28100,Closed Lost,0
+D10126,2025-07-02,lead10126@example.com,North,Manufacturing,Enterprise,2818,Email Campaign,Enterprise,338,10,12,8,0,Yes,21,,8921000,Closed Lost,0
+D10454,2025-07-29,lead10454@example.com,North,Healthcare,Medium,232,Cold Call,Starter,25,5,3,3,0,No,33,,274600,Closed Lost,0
+D10651,2025-02-08,lead10651@example.com,East,Finance,Small,40,Website,Starter,3,12,4,2,1,Yes,28,,23100,Closed Lost,0
+D10914,2025-11-23,lead10914@example.com,South,IT,Medium,197,Cold Call,Professional,19,4,10,5,5,Yes,21,,341200,Closed Lost,0
+D10169,2025-05-12,lead10169@example.com,South,IT,Medium,197,Social Media,Enterprise,30,0,8,6,2,No,38,,855600,Closed Lost,0
+D10777,2025-07-14,lead10777@example.com,East,Retail,Medium,182,Social Media,Professional,35,11,3,3,0,Yes,8,Vendor B,471900,Closed Lost,0
+D10573,2025-10-20,lead10573@example.com,South,Retail,Enterprise,3685,Email Campaign,Enterprise,500,15,6,5,1,Yes,4,Vendor C,11440700,Closed Lost,0
+D10849,2025-11-21,lead10849@example.com,South,Manufacturing,Enterprise,4057,Referral,Professional,500,21,7,10,1,Yes,11,Vendor B,8951000,Closed Won,1
+D10876,2025-04-21,lead10876@example.com,South,Finance,Medium,250,Cold Call,Starter,50,14,4,8,3,Yes,11,Vendor A,433200,Closed Won,1
+D10591,2025-10-22,lead10591@example.com,North,IT,Large,612,Website,Enterprise,129,10,5,1,0,No,23,Vendor B,3972200,Closed Lost,0
+D10026,2025-08-21,lead10026@example.com,North,IT,Large,883,Email Campaign,Starter,127,8,5,3,5,Yes,10,,1515900,Closed Won,1
+D10485,2025-11-11,lead10485@example.com,South,Retail,Large,423,Email Campaign,Professional,80,4,4,2,2,No,36,Vendor C,1136600,Closed Lost,0
+D10706,2025-01-29,lead10706@example.com,North,Education,Enterprise,2095,Website,Professional,305,10,0,2,0,No,13,,4744200,Closed Lost,0
+D10890,2025-04-17,lead10890@example.com,South,Retail,Medium,248,Cold Call,Enterprise,34,0,2,1,0,No,3,,931400,Closed Lost,0
+D10682,2025-11-25,lead10682@example.com,North,IT,Small,41,Website,Starter,8,0,9,6,0,No,1,Vendor A,79300,Closed Lost,0
+D10014,2025-11-27,lead10014@example.com,North,Healthcare,Medium,83,Website,Professional,7,4,5,7,3,No,8,Vendor A,91300,Closed Lost,0
+D10880,2025-05-30,lead10880@example.com,East,Manufacturing,Small,Unknown,Referral,Starter,3,5,7,4,1,Yes,17,,21300,Closed Lost,0
+D10278,2025-05-06,lead10278@example.com,East,Retail,Medium,132,Trade Show,Starter,31,8,8,4,0,Yes,3,,236400,Closed Lost,0
+D10317,2025-02-16,lead10317@example.com,South,Retail,Enterprise,4632,Email Campaign,Professional,500,20,8,4,0,No,5,,6578800,Closed Lost,0
+D10300,2025-04-08,lead10300@example.com,North,Retail,Medium,77,Social Media,Enterprise,15,8,8,4,1,No,12,Vendor A,464100,Closed Lost,0
+D10114,2025-07-30,lead10114@example.com,North,Finance,Large,793,Social Media,Enterprise,59,8,4,5,4,Yes,19,Vendor C,2119900,Closed Lost,0
+D10963,2025-03-17,lead10963@example.com,South,Retail,Small,15,Website,Starter,4,6,8,6,1,No,5,,36700,Closed Lost,0
+D10570,2025-11-21,lead10570@example.com,West,Finance,Large,899,Social Media,Professional,223,12,6,3,1,Yes,4,,3695400,Closed Lost,0
+D10061,2025-12-19,lead10061@example.com,East,IT,Small,40,Social Media,Professional,9,1,5,4,0,No,50,,162400,Closed Lost,0
+D10714,2025-04-17,lead10714@example.com,East,Manufacturing,Small,22,Social Media,Starter,3,6,5,3,3,No,8,,27000,Closed Lost,0
+D10908,2025-08-30,lead10908@example.com,West,Retail,Small,37,Cold Call,Starter,3,8,5,8,1,Yes,28,,19300,Closed Lost,0
+D10716,2025-06-20,lead10716@example.com,East,Manufacturing,Large,896,Social Media,Professional,214,8,4,5,0,No,18,Vendor B,3960300,Closed Lost,0
+D10726,2025-10-11,lead10726@example.com,South,Retail,Small,12,Website,Starter,3,9,5,4,0,No,2,Vendor C,26500,Closed Lost,0
+D10708,2025-05-31,lead10708@example.com,South,Manufacturing,Small,45,Referral,Starter,11,10,4,7,3,No,24,,77600,Closed Won,1
+D10759,2025-11-05,lead10759@example.com,West,Education,Small,17,Referral,Enterprise,3,1,6,4,2,Yes,9,,68600,Closed Lost,0
+D10340,2025-06-20,lead10340@example.com,North,Retail,Large,516,Email Campaign,Enterprise,58,10,10,4,2,Yes,4,,1445400,Closed Lost,0
+D10734,2025-11-15,lead10734@example.com,North,IT,Large,384,Cold Call,Enterprise,94,10,0,0,0,Yes,11,,2004700,Closed Lost,0
+D10980,2025-02-18,lead10980@example.com,North,IT,Large,571,Trade Show,Professional,128,8,6,11,0,Yes,3,,2251800,Closed Lost,0
+D10100,2025-07-20,lead10100@example.com,North,Finance,Enterprise,1820,Referral,Professional,397,24,2,4,3,No,23,Vendor C,3777500,Closed Lost,0
+D10961,2025-02-02,lead10961@example.com,North,Manufacturing,Small,32,Website,Starter,7,5,9,5,3,Yes,15,,85200,Closed Won,1
+D10290,2025-12-18,lead10290@example.com,East,IT,Medium,139,Email Campaign,Professional,15,4,3,10,2,No,2,,272200,Closed Lost,0
+D10975,2025-03-31,lead10975@example.com,West,IT,Small,31,Email Campaign,Starter,6,7,9,6,1,Yes,21,,65000,Closed Lost,0
+D10035,2025-06-17,lead10035@example.com,South,Retail,Medium,56,Cold Call,Starter,12,1,8,3,1,No,3,,119800,Closed Won,1
+D10054,2025-03-13,lead10054@example.com,South,Retail,Medium,122,Website,Enterprise,16,4,3,3,1,Yes,63,,461000,Closed Lost,0
+D10320,2025-10-04,lead10320@example.com,South,IT,Small,50,Cold Call,Starter,7,1,6,2,0,Yes,12,Vendor B,87500,Closed Won,1
+D10957,2025-11-15,lead10957@example.com,South,IT,Small,17,Cold Call,Professional,3,10,7,5,1,Yes,1,,56100,Closed Lost,0
+D10907,2025-04-30,lead10907@example.com,East,Finance,Small,12,Referral,Starter,3,5,6,1,0,No,2,,25500,Closed Won,1
+D10787,2025-11-27,lead10787@example.com,West,Finance,Medium,171,Referral,Starter,26,8,6,6,1,No,40,,310500,Closed Won,1
+D10942,2025-05-28,lead10942@example.com,North,Manufacturing,Small,26,Social Media,Starter,5,8,4,1,0,No,3,,48500,Closed Lost,0
+D10702,2025-02-24,lead10702@example.com,West,IT,Small,25,Referral,Professional,3,6,6,3,1,No,18,,37900,Closed Lost,0
+D10455,2025-02-08,lead10455@example.com,West,Retail,Small,40,Social Media,Starter,4,14,6,1,3,No,3,Vendor C,31900,Closed Won,1
+D10363,2025-03-07,lead10363@example.com,West,Finance,Enterprise,4046,Cold Call,Enterprise,500,28,3,1,0,No,42,,11179600,Closed Lost,0
+D10238,2025-03-26,lead10238@example.com,East,IT,Medium,184,Trade Show,Professional,30,5,4,2,1,Yes,12,,481200,Closed Won,1
+D10165,2025-01-22,lead10165@example.com,West,Retail,Small,39,Email Campaign,Starter,8,6,3,2,0,No,15,,59100,Closed Lost,0
+D10474,2025-04-18,lead10474@example.com,North,IT,Medium,138,Website,Professional,17,9,3,1,3,No,0,,209100,Closed Won,1
+D10378,2025-08-30,lead10378@example.com,East,Retail,Enterprise,2696,Cold Call,Enterprise,500,13,4,0,0,No,3,Vendor C,11162900,Closed Lost,0
+D10373,2025-06-23,lead10373@example.com,West,IT,Medium,136,Trade Show,Professional,23,6,4,2,0,No,39,,362600,Closed Lost,0
+D10309,2025-09-04,lead10309@example.com,West,Finance,Medium,73,Cold Call,Starter,14,5,6,2,2,No,17,Vendor C,154700,Closed Lost,0
+D10846,2025-08-12,lead10846@example.com,South,Education,Large,587,Email Campaign,Enterprise,93,9,1,4,3,No,14,,2488200,Closed Lost,0
+D10588,2025-06-07,lead10588@example.com,South,Retail,Large,900,Cold Call,Enterprise,183,13,8,3,4,Yes,0,,4846700,Closed Lost,0
+D10906,2025-03-17,lead10906@example.com,West,Retail,Small,14,Website,Starter,3,12,8,10,1,Yes,23,Vendor A,30400,Closed Won,1
+D10348,2025-12-16,lead10348@example.com,South,IT,Small,32,Referral,Professional,5,10,12,8,0,No,46,,85800,Closed Won,1
+D10690,2025-09-28,lead10690@example.com,South,Manufacturing,Enterprise,4185,Website,Enterprise,500,12,2,5,1,No,10,,13736300,Closed Lost,0
+D10109,2025-11-09,lead10109@example.com,South,Healthcare,Small,33,Social Media,Starter,7,0,4,10,0,Yes,39,,65800,Closed Lost,0
+D10694,2025-07-13,lead10694@example.com,West,Healthcare,Large,723,Website,Enterprise,43,12,3,6,3,Yes,2,,1184300,Closed Won,1
+D10257,2025-04-04,lead10257@example.com,East,IT,Medium,66,Cold Call,Professional,13,2,2,1,0,No,3,Vendor B,166100,Closed Lost,0
+D10719,2025-04-25,lead10719@example.com,East,IT,Large,959,Email Campaign,Professional,129,14,3,1,2,Yes,13,,1775000,Closed Lost,0
+D10791,2025-04-24,lead10791@example.com,West,IT,Small,25,Trade Show,Starter,4,2,6,4,2,No,3,,39600,Closed Won,1
+D10473,2025-06-29,lead10473@example.com,South,Retail,Medium,197,Referral,Enterprise,16,8,3,4,0,No,14,Vendor A,601800,Closed Lost,0
+D10603,2025-06-22,lead10603@example.com,West,Healthcare,Small,34,Website,Professional,3,11,3,4,2,No,90,,46700,Closed Lost,0
+D10811,2025-05-14,lead10811@example.com,West,Finance,Enterprise,4604,Website,Enterprise,488,15,1,4,0,Yes,13,Vendor B,11181900,Closed Lost,0
+D10930,2025-03-26,lead10930@example.com,West,Manufacturing,Large,329,Social Media,Professional,73,5,6,4,3,No,23,,1344200,Closed Lost,0
+D10352,2025-01-27,lead10352@example.com,West,IT,Small,46,Social Media,Enterprise,10,7,1,3,0,No,17,,295800,Closed Lost,0
+D10542,2025-01-17,lead10542@example.com,West,IT,Medium,139,Cold Call,Professional,14,5,8,3,2,No,23,,245000,Closed Lost,0
+D10229,2025-06-22,lead10229@example.com,West,IT,Medium,235,Cold Call,Starter,57,8,3,2,1,Yes,2,,464100,Closed Lost,0
+D10205,2025-10-15,lead10205@example.com,East,Manufacturing,Small,19,Trade Show,Starter,3,2,4,2,1,No,40,Vendor A,30300,Closed Lost,0
+D10625,2025-12-18,lead10625@example.com,South,Finance,Medium,134,Email Campaign,Starter,23,7,6,6,1,No,56,,180200,Closed Won,1
+D10783,2025-01-16,lead10783@example.com,North,Retail,Small,47,Cold Call,Starter,9,7,6,3,0,No,7,,65600,Closed Lost,0
+D10967,2025-12-26,lead10967@example.com,East,Healthcare,Small,26,Cold Call,Starter,3,3,5,4,2,No,31,,28500,Closed Won,1
+D10154,2025-02-28,lead10154@example.com,South,Retail,Medium,158,Website,Professional,30,9,9,7,4,Yes,4,Vendor B,434700,Closed Won,1
+D10677,2025-11-05,lead10677@example.com,South,Retail,Medium,193,Referral,Starter,38,7,7,4,3,Yes,29,,362200,Closed Lost,0
+D10027,2025-08-09,lead10027@example.com,East,Finance,Small,45,Email Campaign,Professional,8,10,5,6,1,No,17,Vendor A,146500,Closed Lost,0
+D10058,2025-06-08,lead10058@example.com,North,IT,Small,40,Website,Starter,10,6,1,1,1,No,22,,92800,Closed Lost,0
+D10047,2025-10-31,lead10047@example.com,East,Education,Small,14,Cold Call,Starter,3,11,13,8,1,Yes,13,,31300,Closed Lost,0
+D10099,2025-12-22,lead10099@example.com,West,Finance,Large,646,Email Campaign,Professional,64,8,7,5,0,No,6,,734400,Closed Lost,0
+D10972,2025-12-16,lead10972@example.com,North,Healthcare,Small,25,Referral,Starter,3,5,1,1,0,No,32,,33400,Closed Lost,0
+D10740,2025-03-19,lead10740@example.com,West,IT,Small,39,Website,Starter,9,5,5,2,1,No,7,,73700,Closed Lost,0
+D10298,2025-02-06,lead10298@example.com,South,IT,Small,31,Email Campaign,Starter,5,11,8,1,1,No,9,,36200,Closed Lost,0
+D10973,2025-12-17,lead10973@example.com,North,Retail,Small,16,Website,Starter,3,9,5,6,1,No,10,,24600,Closed Won,1
+D10494,2025-06-30,lead10494@example.com,West,Education,Medium,182,Email Campaign,Starter,13,5,3,4,0,No,25,,92900,Closed Lost,0
+D10141,2025-05-19,lead10141@example.com,West,IT,Small,11,Website,Starter,3,,3,4,2,No,2,,25100,Closed Won,1
+D10654,2025-04-26,lead10654@example.com,South,Retail,Small,46,Email Campaign,Starter,6,9,7,4,1,No,7,Vendor A,50500,Closed Won,1
+D10644,2025-10-29,lead10644@example.com,East,Manufacturing,Medium,60,Email Campaign,Starter,13,3,8,8,5,Yes,13,Vendor B,121400,Closed Lost,0
+D10423,2025-04-10,lead10423@example.com,North,Finance,Large,585,Cold Call,Professional,143,4,2,1,0,No,12,,2299700,Closed Lost,0
+D10260,2025-07-23,lead10260@example.com,North,Manufacturing,Medium,151,Cold Call,Starter,30,0,5,3,1,Yes,0,Vendor A,262100,Closed Lost,0
+D10889,2025-10-04,lead10889@example.com,West,,Small,29,Cold Call,Starter,3,7,5,1,0,No,18,Vendor B,29100,Closed Lost,0
+D10064,2025-11-16,lead10064@example.com,North,Finance,Medium,82,Cold Call,Starter,16,0,4,4,1,No,0,,170800,Closed Lost,0
+D10886,2025-10-24,lead10886@example.com,North,IT,Medium,62,Referral,Starter,5,8,3,0,0,No,0,,33300,Closed Lost,0
+D10955,2025-12-05,lead10955@example.com,West,Education,Enterprise,1273,Website,Enterprise,110,5,3,5,2,No,12,Vendor C,2607500,Closed Lost,0
+D10730,2025-12-10,lead10730@example.com,South,IT,Small,32,Email Campaign,Starter,7,0,3,0,0,No,54,Vendor A,82000,Closed Lost,0
+D10510,2025-08-16,lead10510@example.com,East,IT,Large,760,Trade Show,Enterprise,178,10,7,3,1,Yes,16,,5032200,Closed Won,1
+D10758,2025-03-28,lead10758@example.com,North,Education,Large,547,Referral,Professional,124,8,11,1,0,Yes,34,,2518400,Closed Lost,0
+D10686,2025-02-23,lead10686@example.com,South,IT,Enterprise,4177,Cold Call,Professional,500,25,5,4,1,No,31,,7572100,Closed Lost,0
+D10782,2025-10-04,lead10782@example.com,East,Manufacturing,Small,33,Social Media,Starter,4,3,6,2,1,No,0,,43800,Closed Lost,0
+D10147,2025-07-10,lead10147@example.com,West,Education,Small,14,Social Media,Professional,3,0,9,2,1,No,8,,48100,Closed Lost,0
+D10466,2025-11-12,lead10466@example.com,North,IT,Enterprise,4146,Social Media,Professional,500,19,5,2,2,Yes,43,,7613800,Closed Lost,0
+D10918,2025-03-23,lead10918@example.com,West,Healthcare,Small,20,Referral,Starter,3,,6,6,0,Yes,13,,27000,Closed Won,1
+D10968,2025-06-26,lead10968@example.com,North,IT,Medium,140,Website,Professional,10,8,9,3,1,No,5,,159500,Closed Lost,0
+D10271,2025-06-16,lead10271@example.com,West,Retail,Medium,148,Social Media,Enterprise,24,0,3,5,4,No,10,Vendor C,615900,Closed Won,1
+D10545,2025-07-05,lead10545@example.com,East,IT,Medium,165,Website,Professional,41,9,4,5,0,Yes,33,Vendor B,635100,Closed Lost,0
+D10404,2025-08-27,lead10404@example.com,East,Finance,Medium,219,Cold Call,Enterprise,43,6,2,4,0,No,14,,1425100,Closed Lost,0
+D10111,2025-01-13,lead10111@example.com,West,IT,Large,289,Trade Show,Professional,60,13,2,1,0,No,3,,811800,Closed Lost,0
+D10172,2025-08-09,lead10172@example.com,North,Education,Medium,167,Website,Professional,11,7,7,6,1,Yes,42,,139000,Closed Lost,0
+D10952,2025-10-29,lead10952@example.com,East,Finance,Enterprise,3623,Website,Enterprise,500,19,8,3,0,No,12,,12034600,Closed Won,1
+D10802,2025-03-21,lead10802@example.com,East,Retail,Large,970,Referral,Enterprise,64,5,10,9,3,Yes,5,,1633800,Closed Won,1
+D10899,2025-01-14,lead10899@example.com,North,Education,Enterprise,2868,Cold Call,Enterprise,500,18,6,1,1,Yes,6,,15194300,Closed Lost,0
+D10010,2025-05-10,lead10010@example.com,South,Healthcare,Small,25,Website,Professional,4,1,5,8,2,Yes,53,,56700,Closed Won,1
+D10768,2025-01-18,lead10768@example.com,East,Manufacturing,Small,20,Cold Call,Starter,4,4,9,6,1,Yes,23,,27700,Closed Lost,0
+D10206,2025-08-13,lead10206@example.com,East,Manufacturing,Enterprise,2174,Email Campaign,Enterprise,461,15,10,3,4,Yes,19,Vendor A,8079100,Closed Lost,0
+D10512,2025-09-28,lead10512@example.com,North,Healthcare,Medium,225,Website,Professional,17,5,5,1,1,No,3,Vendor C,327000,Closed Lost,0
+D10744,2025-02-04,lead10744@example.com,North,Education,Small,32,Cold Call,Professional,4,5,4,10,1,No,27,,66700,Closed Lost,0
+D10331,2025-01-14,lead10331@example.com,North,Education,Large,978,Trade Show,Enterprise,225,17,5,4,1,No,10,,6153500,Closed Lost,0
+D10933,2025-05-03,lead10933@example.com,East,Education,Medium,86,Trade Show,Professional,15,13,8,3,0,No,6,,172000,Closed Lost,0
+D10358,2025-10-24,lead10358@example.com,West,Retail,Large,384,Website,Professional,73,6,3,7,3,Yes,1,Vendor B,1107400,Closed Won,1
+D10062,2025-03-18,lead10062@example.com,West,Finance,Small,41,Referral,Starter,8,2,7,9,4,No,18,,72600,Closed Won,1
+D10707,2025-08-26,lead10707@example.com,South,Retail,Medium,157,Social Media,Professional,39,3,9,3,3,Yes,8,Vendor B,788800,Closed Lost,0
+D10238,2025-03-26,lead10238@example.com,East,IT,Medium,184,Trade Show,Professional,30,5,4,2,1,Yes,12,,481200,Closed Won,1
+D10780,2025-02-26,lead10780@example.com,South,IT,Medium,113,Social Media,Starter,25,6,3,4,0,No,30,Vendor A,210600,Closed Lost,0
+D10985,2025-03-15,lead10985@example.com,West,Healthcare,Enterprise,3174,Email Campaign,Enterprise,169,14,10,7,2,Yes,4,,4192400,Closed Lost,0
+D10809,2025-07-20,lead10809@example.com,West,Retail,Small,38,Trade Show,Starter,3,3,0,4,0,No,8,,39500,Closed Lost,0
+D10362,2025-09-20,lead10362@example.com,East,IT,Small,36,Email Campaign,Starter,3,1,12,12,3,Yes,29,Vendor C,24600,Closed Won,1
+D10587,2025-03-30,lead10587@example.com,West,IT,Small,34,Email Campaign,Starter,3,8,5,1,0,No,5,,19700,Closed Lost,0
+D10532,2025-03-15,lead10532@example.com,North,Retail,Medium,68,Social Media,Professional,4,5,9,1,2,Yes,7,Vendor B,77600,Closed Won,1
+D10531,2025-10-23,lead10531@example.com,North,IT,Small,42,Social Media,Starter,7,0,7,8,2,No,6,,60800,Closed Lost,0
+D10110,2025-06-21,lead10110@example.com,South,Healthcare,Medium,238,Social Media,Professional,38,6,2,3,0,No,3,,527800,Closed Lost,0
+D10858,2025-12-06,lead10858@example.com,South,Retail,Small,32,Email Campaign,Starter,4,1,6,5,5,Yes,31,Vendor B,42200,Closed Won,1
+D10306,2025-08-02,lead10306@example.com,South,Finance,Large,701,Email Campaign,Professional,113,14,9,6,2,No,7,Vendor A,1340900,Closed Lost,0
+D10468,2025-07-27,lead10468@example.com,South,Finance,Small,11,Website,Starter,3,12,2,8,0,No,52,,25600,Closed Lost,0
+D10737,2025-04-22,lead10737@example.com,East,Healthcare,Small,16,Referral,Starter,3,1,9,7,1,Yes,7,Vendor A,28700,Closed Won,1
+D10149,2025-12-12,lead10149@example.com,North,Retail,Small,44,Trade Show,Starter,7,8,5,6,3,No,28,,51800,Closed Lost,0
+D10939,2025-02-26,lead10939@example.com,East,Finance,Medium,129,Cold Call,Starter,23,6,3,7,1,Yes,3,,240700,Closed Lost,0
+D10658,2025-11-22,lead10658@example.com,East,IT,Medium,95,Website,Enterprise,17,1,3,5,0,Yes,25,,546600,Closed Lost,0
+D10837,2025-12-17,lead10837@example.com,West,IT,Small,42,Website,Starter,10,5,4,5,0,No,4,,96300,Closed Lost,0
+D10133,2025-05-09,lead10133@example.com,South,Manufacturing,Medium,109,Website,Professional,12,8,4,6,1,No,28,,138100,Closed Lost,0
+D10486,2025-12-29,lead10486@example.com,East,Retail,Small,33,Website,Starter,3,8,10,9,3,Yes,21,,30800,Closed Won,1
+D10660,2025-10-26,lead10660@example.com,West,IT,Small,27,Social Media,Starter,5,7,2,6,2,No,6,Vendor B,55100,Closed Lost,0
+D10129,2025-03-05,lead10129@example.com,West,Education,Small,18,Website,Starter,3,0,3,4,1,No,13,,32300,Closed Lost,0
+D10592,2025-07-01,lead10592@example.com,East,IT,Medium,218,Trade Show,Starter,19,6,9,7,0,No,7,,123800,Closed Lost,0
+D10559,2025-12-05,lead10559@example.com,West,Manufacturing,Enterprise,1744,Website,Professional,117,5,6,9,4,Yes,31,,2224600,Closed Lost,0
+D10598,2025-07-06,lead10598@example.com,South,Retail,Small,29,Referral,Professional,7,0,10,5,1,No,14,,145600,Closed Lost,0
+D10500,2025-03-27,lead10500@example.com,East,IT,Small,38,Email Campaign,Starter,5,2,5,9,1,No,3,,47700,Closed Won,1
+D10795,2025-05-22,lead10795@example.com,East,Retail,Medium,148,Website,Professional,20,12,6,7,0,Yes,26,,344600,Closed Lost,0
+D10322,2025-07-22,lead10322@example.com,North,Education,Medium,91,Trade Show,Enterprise,6,7,10,7,1,No,30,,194200,Closed Won,1
+D10472,2025-05-15,lead10472@example.com,East,Healthcare,Large,567,Trade Show,Professional,126,12,23,13,4,Yes,3,Vendor B,1684700,Closed Won,1
+D10595,2025-04-03,lead10595@example.com,North,Healthcare,Medium,170,Social Media,Professional,20,10,5,5,0,No,35,,344700,Closed Lost,0
+D10776,2025-12-06,lead10776@example.com,South,Retail,Small,46,Website,Starter,5,7,3,4,0,No,25,,38900,Closed Lost,0
+D10483,2025-01-04,lead10483@example.com,West,IT,Large,375,Email Campaign,Starter,42,5,8,5,3,No,15,,411500,Closed Lost,0
+D10710,2025-01-09,lead10710@example.com,East,Education,Medium,94,Referral,Starter,13,7,5,5,6,Yes,18,,127600,Closed Lost,0
+D10467,2025-07-21,lead10467@example.com,West,Manufacturing,Large,792,Website,Professional,62,14,6,2,0,No,53,,1054600,Closed Lost,0
+D10135,2025-04-04,lead10135@example.com,West,Retail,Large,Unknown,Trade Show,Enterprise,62,13,4,4,0,Yes,23,,1558100,Closed Lost,0
+D10233,2025-06-04,lead10233@example.com,West,Finance,Small,33,Trade Show,Professional,5,4,12,6,1,Yes,10,,77900,Closed Lost,0
+D10160,2025-04-19,lead10160@example.com,South,IT,Small,34,Website,Professional,5,11,1,1,2,No,1,,63500,Closed Lost,0
+D10356,2025-03-03,lead10356@example.com,North,Healthcare,Large,256,Cold Call,Professional,31,3,2,8,2,No,4,,749300,Closed Lost,0
+D10327,2025-06-25,lead10327@example.com,North,Retail,Large,590,Referral,Enterprise,67,15,6,10,0,Yes,7,,1551400,Closed Lost,0
+D10397,2025-11-08,lead10397@example.com,South,Healthcare,Large,970,Website,Enterprise,153,20,10,4,0,Yes,11,,3494400,Closed Lost,0
+D10049,2025-06-20,lead10049@example.com,West,Retail,Medium,190,Website,Enterprise,25,4,2,5,0,Yes,2,Vendor C,818500,Closed Lost,0
+D10075,2025-08-06,lead10075@example.com,East,IT,Medium,219,Website,Enterprise,28,7,3,1,0,No,16,,707800,Closed Lost,0
+D10750,2025-12-18,lead10750@example.com,South,IT,Large,807,Trade Show,Starter,187,13,9,11,1,Yes,9,,1688300,Closed Won,1
+D10800,2025-08-09,lead10800@example.com,North,Retail,Large,664,Website,Professional,156,9,12,15,1,Yes,10,,1930500,Closed Lost,0
+D10839,2025-05-11,lead10839@example.com,West,Finance,Small,33,Email Campaign,Starter,7,0,18,16,4,Yes,13,,71700,Closed Won,1
+D10576,2025-12-26,lead10576@example.com,East,IT,Small,20,Social Media,Starter,3,0,4,2,0,No,5,,32200,Closed Won,1
+D10492,2025-01-10,lead10492@example.com,West,Finance,Small,47,Website,Starter,3,7,4,3,1,No,0,,27400,Closed Won,1
+D10345,2025-06-14,lead10345@example.com,East,Healthcare,Small,48,Social Media,Professional,3,6,4,7,2,Yes,1,Vendor A,46600,Closed Lost,0
+D10633,2025-01-21,lead10633@example.com,South,Manufacturing,Large,403,Email Campaign,Professional,87,8,6,5,3,No,14,,1584900,Closed Lost,0
+D10615,2025-07-27,lead10615@example.com,East,Retail,Medium,53,Referral,Enterprise,9,8,4,6,4,Yes,35,Vendor C,240000,Closed Won,1
+D10490,2025-02-20,lead10490@example.com,North,Healthcare,Enterprise,2661,Cold Call,Professional,264,4,9,3,0,No,9,Vendor A,5629100,Closed Lost,0
+D10894,2025-10-03,lead10894@example.com,East,Retail,Large,371,Trade Show,Professional,61,8,6,1,1,Yes,9,,1079500,Closed Lost,0
+D10596,2025-02-16,lead10596@example.com,West,Healthcare,Large,367,Social Media,Enterprise,62,4,4,2,5,Yes,8,,1924300,Closed Won,1
+D10519,2025-05-27,lead10519@example.com,South,Finance,Large,826,Social Media,Professional,192,12,1,2,0,No,7,Vendor A,3272200,Closed Lost,0
+D10098,2025-09-24,lead10098@example.com,East,Retail,Small,38,Website,Professional,8,2,3,3,1,No,6,,116500,Closed Lost,0
+D10284,2025-05-30,lead10284@example.com,East,Manufacturing,Small,20,Referral,Starter,3,7,14,8,0,Yes,29,Vendor A,26900,Closed Won,1
+D10681,2025-05-23,lead10681@example.com,East,Healthcare,Enterprise,3533,Cold Call,Enterprise,500,13,7,2,0,Yes,13,,13391400,Closed Won,1
+D10286,2025-02-07,lead10286@example.com,West,IT,Small,36,Website,Professional,7,7,6,3,5,Yes,7,Vendor B,119900,Closed Lost,0
+D10128,2025-02-04,lead10128@example.com,West,Manufacturing,Medium,163,Referral,Professional,38,0,12,6,1,Yes,15,,702800,Closed Won,1
+D10372,2025-08-18,lead10372@example.com,North,Retail,Medium,66,Website,Professional,10,11,2,1,0,Yes,14,,211400,Closed Lost,0
+D10412,2025-10-09,lead10412@example.com,West,Retail,Large,521,Trade Show,Professional,99,9,5,8,3,No,3,Vendor C,1547600,Closed Lost,0
+D10645,2025-04-19,lead10645@example.com,South,IT,Enterprise,3640,Website,Enterprise,500,18,5,2,0,No,2,,13391000,Closed Lost,0
+D10982,2025-08-06,lead10982@example.com,South,Manufacturing,Large,485,Trade Show,Enterprise,81,9,8,4,3,No,25,,1974700,Closed Won,1
+D10366,2025-11-07,lead10366@example.com,South,IT,Small,18,Social Media,Starter,4,,5,5,1,No,5,,44400,Closed Won,1
+D10601,2025-12-07,lead10601@example.com,North,IT,Small,32,Email Campaign,Starter,6,6,5,7,1,No,7,,50000,Closed Lost,0
+D10081,2025-05-30,lead10081@example.com,South,IT,Medium,139,Cold Call,Professional,23,10,8,4,1,No,41,,266000,Closed Lost,0
+D10159,2025-01-14,lead10159@example.com,South,Healthcare,Small,21,Email Campaign,Starter,4,8,3,3,2,No,9,,35700,Closed Lost,0
+D10424,2025-07-21,lead10424@example.com,West,Finance,Enterprise,2898,Email Campaign,Professional,410,16,3,2,2,No,11,,5061600,Closed Lost,0
+D10748,2025-06-27,lead10748@example.com,West,IT,Large,725,Trade Show,Enterprise,161,10,7,4,0,No,22,,3437500,Closed Won,1
+D10325,2025-02-26,lead10325@example.com,South,Retail,Small,35,Website,Starter,7,8,6,4,2,No,0,,54300,Closed Won,1
+D10866,2025-01-31,lead10866@example.com,West,IT,Medium,186,Website,Professional,33,5,8,3,1,Yes,29,,534900,Closed Won,1
+D10781,2025-08-01,lead10781@example.com,West,Manufacturing,Small,46,Email Campaign,Starter,10,11,12,8,0,No,18,,85800,Closed Lost,0
+D10676,2025-06-19,lead10676@example.com,East,Education,Medium,196,Social Media,Professional,24,5,6,1,5,No,5,,415500,Closed Lost,0
+D10643,2025-09-28,lead10643@example.com,East,Healthcare,Enterprise,1355,Referral,Enterprise,131,12,13,9,5,Yes,4,,2347000,Closed Won,1
+D10627,2025-06-28,lead10627@example.com,East,Education,Small,40,Email Campaign,Professional,10,8,3,0,0,No,14,,147300,Closed Lost,0
+D10732,2025-05-19,lead10732@example.com,East,IT,Large,288,Website,Enterprise,39,7,7,3,2,Yes,3,,793000,Closed Lost,0
+D10285,2025-02-19,lead10285@example.com,West,IT,Small,22,Website,Starter,3,5,7,4,2,Yes,1,,25700,Closed Lost,0
+D10438,2025-08-03,lead10438@example.com,East,Healthcare,Small,39,Cold Call,Starter,8,0,2,7,0,Yes,13,Vendor B,69600,Closed Lost,0
+D10180,2025-11-22,lead10180@example.com,East,Education,Large,541,Social Media,Professional,39,1,4,3,1,No,29,Vendor A,554100,Closed Lost,0
+D10871,2025-04-26,lead10871@example.com,East,Healthcare,Small,20,Trade Show,Professional,3,0,1,1,4,Yes,11,,51000,Closed Won,1
+D10840,2025-07-28,lead10840@example.com,East,IT,Enterprise,2515,Email Campaign,Professional,500,24,3,4,1,No,7,,5768000,Closed Won,1
+D10223,2025-08-08,lead10223@example.com,West,Education,Small,45,Website,Starter,8,6,8,4,0,No,0,,73800,Closed Lost,0
+D10123,2025-10-02,lead10123@example.com,South,IT,Large,804,Cold Call,Professional,86,14,5,4,1,Yes,37,,1182200,Closed Lost,0
+D10762,2025-01-12,lead10762@example.com,West,Education,Medium,76,Website,Starter,11,8,9,4,3,Yes,6,,107000,Closed Won,1
+D10094,2025-07-31,lead10094@example.com,West,Retail,Medium,176,Referral,Starter,21,4,7,2,3,No,10,,217200,Closed Won,1
+D10751,2025-12-02,lead10751@example.com,West,IT,Medium,104,Website,Professional,11,10,4,5,0,No,4,,146500,Closed Lost,0
+D10874,2025-10-14,lead10874@example.com,North,Education,Medium,208,Referral,Starter,51,0,4,5,1,No,4,,391300,Closed Won,1
+D10870,2025-02-15,lead10870@example.com,West,IT,Medium,183,Social Media,Starter,41,11,1,3,2,Yes,16,Vendor B,440500,Closed Won,1
+D10448,2025-07-14,lead10448@example.com,West,Retail,Large,627,Referral,Enterprise,154,11,6,6,5,Yes,0,Vendor B,3039200,Closed Won,1
+D10390,2025-08-23,lead10390@example.com,West,Manufacturing,Enterprise,1797,Email Campaign,Enterprise,278,10,6,1,0,No,41,,7267100,Closed Lost,0
+D10432,2025-04-13,lead10432@example.com,East,Education,Small,48,Email Campaign,Professional,3,12,1,5,0,No,12,Vendor C,49700,Closed Lost,0
+D10245,2025-09-28,lead10245@example.com,West,Healthcare,Large,562,Website,Professional,101,6,5,5,3,Yes,7,,1448600,Closed Lost,0
+D10385,2025-01-03,lead10385@example.com,North,Manufacturing,Medium,117,Website,Starter,27,6,2,6,2,No,2,,229500,Closed Lost,0
+D10680,2025-12-08,lead10680@example.com,South,IT,Enterprise,3247,Social Media,Starter,338,20,2,3,1,No,15,Vendor C,2324600,Closed Lost,0
+D10221,2025-01-12,lead10221@example.com,North,Healthcare,Small,15,Email Campaign,Professional,3,7,3,2,2,Yes,9,Vendor B,45700,Closed Won,1
+D10450,2025-06-03,lead10450@example.com,North,Retail,Medium,200,Website,Enterprise,15,4,8,5,4,Yes,1,Vendor C,489500,Closed Won,1
+D10016,2025-03-06,lead10016@example.com,West,Retail,Small,18,Cold Call,Starter,3,5,6,3,0,Yes,29,,30700,Closed Won,1
+D10553,2025-02-20,lead10553@example.com,East,IT,Small,45,Trade Show,Professional,5,9,8,4,1,Yes,12,,84900,Closed Lost,0
+D10524,2025-07-04,lead10524@example.com,North,Education,Enterprise,4067,Website,Enterprise,500,19,5,0,0,No,5,Vendor C,10021000,Closed Lost,0
+D10398,2025-04-16,lead10398@example.com,East,Manufacturing,Small,21,Social Media,Starter,4,8,4,3,0,No,5,,33000,Closed Lost,0
+D10396,2025-03-06,lead10396@example.com,South,Education,Small,39,Social Media,Starter,4,8,9,8,2,Yes,30,,32400,Closed Lost,0
+D10254,2025-08-31,lead10254@example.com,North,Finance,Small,11,Referral,Starter,3,1,7,4,1,Yes,23,,33800,Closed Won,1
+D10935,2025-03-24,lead10935@example.com,West,Healthcare,Small,29,Website,Starter,7,1,10,7,3,No,27,,72900,Closed Lost,0
+D10794,2025-04-14,lead10794@example.com,South,Healthcare,Medium,124,Email Campaign,Starter,22,5,8,3,1,Yes,2,,161800,Closed Lost,0
+D10847,2025-04-15,lead10847@example.com,South,IT,Large,616,Social Media,Enterprise,70,11,3,4,2,No,39,,1663500,Closed Lost,0
+D10361,2025-06-23,lead10361@example.com,South,Finance,Small,21,Referral,Starter,3,1,2,4,1,No,4,,25900,Closed Lost,0
+D10244,2025-11-18,lead10244@example.com,East,Healthcare,Small,28,Cold Call,Enterprise,4,0,4,3,1,Yes,8,Vendor C,110300,Closed Lost,0
+D10767,2025-02-16,lead10767@example.com,West,IT,Medium,245,Email Campaign,Professional,25,4,2,4,0,No,26,,457800,Closed Lost,0
+D10173,2025-12-07,lead10173@example.com,South,IT,Medium,55,Referral,Starter,5,6,4,3,2,No,29,,44800,Closed Lost,0
+D10687,2025-02-16,lead10687@example.com,North,Retail,Medium,227,Email Campaign,Starter,40,3,3,4,0,No,12,Vendor B,406700,Closed Lost,0
+D10148,2025-12-16,lead10148@example.com,South,Education,Medium,55,Trade Show,Enterprise,5,0,7,6,1,No,11,Vendor A,119200,Closed Lost,0
+D10187,2025-03-31,lead10187@example.com,South,Retail,Medium,Unknown,Website,Professional,35,0,8,8,2,No,11,,546700,Closed Won,1
+D10044,2025-06-07,lead10044@example.com,North,Finance,Medium,113,Website,Professional,19,8,2,3,2,No,12,,377500,Closed Lost,0
+D10617,2025-11-25,lead10617@example.com,West,Healthcare,Medium,193,Social Media,Starter,46,11,7,4,0,No,28,Vendor C,391900,Closed Lost,0
+D10529,2025-04-19,lead10529@example.com,North,Retail,Medium,197,Trade Show,Professional,16,5,12,4,0,Yes,6,,252900,Closed Lost,0
+D10926,2025-12-06,lead10926@example.com,North,Manufacturing,Large,680,Website,Professional,66,11,6,2,3,Yes,2,,897200,Closed Lost,0
+D10297,2025-08-15,lead10297@example.com,North,,Small,46,Social Media,Starter,5,1,6,9,4,Yes,4,,49800,Closed Lost,0
+D10604,2025-05-03,lead10604@example.com,North,Healthcare,Small,13,Trade Show,Starter,3,0,7,7,0,Yes,4,,25900,Closed Won,1
+D10139,2025-09-26,lead10139@example.com,West,Retail,Medium,213,Website,Starter,14,13,8,5,2,No,23,,129600,Closed Lost,0
+D10055,2025-06-24,lead10055@example.com,South,IT,Enterprise,1745,Trade Show,Enterprise,259,12,9,4,2,Yes,5,,6988000,Closed Won,1
+D10670,2025-09-17,lead10670@example.com,North,IT,Medium,76,Email Campaign,Professional,12,6,2,7,3,Yes,3,,159800,Closed Lost,0
+D10052,2025-05-14,lead10052@example.com,South,IT,Medium,243,Social Media,Starter,20,0,2,3,1,No,29,Vendor B,230300,Closed Lost,0
+D10820,2025-09-28,lead10820@example.com,South,Education,Small,21,Cold Call,Starter,3,2,2,3,1,Yes,4,,29400,Closed Lost,0
+D10319,2025-09-01,lead10319@example.com,West,Finance,Medium,134,Cold Call,Starter,26,3,11,7,1,No,19,Vendor C,184800,Closed Lost,0
+D10023,2025-09-23,lead10023@example.com,South,Manufacturing,Small,20,Website,Starter,4,9,12,3,1,No,15,Vendor C,42000,Closed Won,1
+D10501,2025-07-08,lead10501@example.com,North,Retail,Enterprise,2140,Email Campaign,Enterprise,441,22,6,3,1,Yes,2,Vendor B,12117300,Closed Won,1
+D10801,2025-11-19,lead10801@example.com,East,Manufacturing,Medium,194,Trade Show,Professional,21,8,6,3,1,No,4,,318200,Closed Lost,0
+D10295,2025-08-29,lead10295@example.com,North,Finance,Medium,67,Referral,Starter,16,12,13,3,3,Yes,1,,120600,Closed Won,1
+D10210,2025-10-07,lead10210@example.com,South,Retail,Enterprise,2494,Cold Call,Enterprise,160,1,1,3,0,Yes,90,,5191000,Closed Lost,0
+D10713,2025-08-20,lead10713@example.com,North,,Small,15,Social Media,Starter,3,3,7,7,0,Yes,16,,23600,Closed Won,1
+D10143,2025-08-10,lead10143@example.com,East,Education,Enterprise,1553,Cold Call,Professional,239,10,3,2,0,Yes,11,,2677300,Closed Lost,0
+D10051,2025-12-28,lead10051@example.com,West,Manufacturing,Small,36,Email Campaign,Enterprise,7,11,11,6,1,No,6,,171000,Closed Lost,0
+D10167,2025-02-01,lead10167@example.com,South,Healthcare,Large,480,Email Campaign,Enterprise,94,12,6,2,0,No,5,,2525100,Closed Lost,0
+D10622,2025-03-08,lead10622@example.com,South,Education,Medium,161,Cold Call,Enterprise,31,6,4,5,1,No,10,,806400,Closed Lost,0
+D10656,2025-06-23,lead10656@example.com,East,IT,Medium,123,Cold Call,Professional,26,0,2,4,0,No,28,,423900,Closed Lost,0
+D10082,2025-09-12,lead10082@example.com,North,Finance,Medium,144,Email Campaign,Professional,20,6,7,12,2,Yes,3,,339500,Closed Lost,0
+D10667,2025-07-21,lead10667@example.com,South,Manufacturing,Small,49,Trade Show,Starter,3,5,10,6,0,No,3,Vendor C,23000,Closed Won,1
+D10984,2025-07-13,lead10984@example.com,West,Retail,Medium,210,Cold Call,Starter,24,12,7,12,2,Yes,12,Vendor C,241100,Closed Lost,0
+D10901,2025-05-08,lead10901@example.com,West,Finance,Small,45,Cold Call,Starter,10,3,10,4,0,Yes,1,,120900,Closed Lost,0
+D10067,2025-07-12,lead10067@example.com,West,IT,Small,32,Social Media,Starter,5,0,4,3,1,No,12,Vendor B,42500,Closed Lost,0
+D10733,2025-08-02,lead10733@example.com,East,IT,Medium,Unknown,Social Media,Starter,51,9,8,2,0,Yes,7,,541200,Closed Lost,0
+D10657,2025-03-03,lead10657@example.com,South,Healthcare,Small,45,Website,Professional,8,3,7,7,0,No,13,,116000,Closed Lost,0
+D10936,2025-09-07,lead10936@example.com,West,Retail,Large,434,Referral,Enterprise,108,5,7,4,0,No,44,Vendor B,3032300,Closed Lost,0
+D10950,2025-04-29,lead10950@example.com,West,IT,Large,930,Trade Show,Starter,107,11,5,6,1,No,17,,866500,Closed Lost,0
+D10511,2025-11-19,lead10511@example.com,East,Healthcare,Small,39,Trade Show,Starter,5,7,5,4,0,No,6,,29800,Closed Lost,0
+D10514,2025-05-10,lead10514@example.com,North,Finance,Medium,158,Referral,Starter,24,2,8,11,2,No,11,,183500,Closed Won,1
+D10065,2025-12-16,lead10065@example.com,South,Manufacturing,Medium,157,Trade Show,Professional,22,7,9,6,0,Yes,10,,313000,Closed Won,1
+D10735,2025-06-08,lead10735@example.com,West,Manufacturing,Small,34,Email Campaign,Starter,7,4,4,4,1,No,21,Vendor C,58000,Closed Lost,0
+D10265,2025-07-13,lead10265@example.com,West,Manufacturing,Large,980,Social Media,Professional,240,19,0,6,0,No,20,,2346600,Closed Lost,0
+D10865,2025-01-19,lead10865@example.com,West,Finance,Medium,236,Trade Show,Professional,28,1,5,5,1,No,23,,603000,Closed Lost,0
+D10464,2025-03-16,lead10464@example.com,West,Finance,Small,15,Email Campaign,Enterprise,3,0,7,4,1,Yes,35,,86100,Closed Lost,0
+D10499,2025-03-26,lead10499@example.com,West,Education,Large,332,Social Media,Professional,19,0,4,4,0,No,9,,252100,Closed Lost,0
+D10021,2025-03-02,lead10021@example.com,South,Healthcare,Enterprise,1120,Website,Enterprise,167,16,9,7,0,No,4,,4460800,Closed Lost,0
+D10368,2025-12-24,lead10368@example.com,East,Finance,Small,14,Email Campaign,Starter,3,0,6,4,2,Yes,8,Vendor A,34800,Closed Won,1
+D10769,2025-03-10,lead10769@example.com,South,Finance,Large,882,Email Campaign,Professional,180,17,10,8,2,Yes,23,,2114000,Closed Won,1
+D10697,2025-08-03,lead10697@example.com,South,Healthcare,Medium,131,Website,Starter,10,5,12,7,0,No,19,,74000,Closed Lost,0
+D10720,2025-07-08,lead10720@example.com,North,Finance,Enterprise,3018,Website,Enterprise,500,22,4,5,2,No,1,,9283900,Closed Lost,0
+D10579,2025-09-14,lead10579@example.com,North,Finance,Medium,210,Website,Professional,14,9,1,4,1,No,5,Vendor B,260200,Closed Lost,0
+D10262,2025-12-16,lead10262@example.com,North,Manufacturing,Small,27,Referral,Starter,3,6,12,5,0,No,4,,24500,Closed Lost,0
+D10653,2025-05-15,lead10653@example.com,South,Manufacturing,Medium,65,Referral,Enterprise,14,12,4,4,1,Yes,58,,310100,Closed Lost,0
+D10721,2025-07-22,lead10721@example.com,North,Retail,Large,264,Website,Professional,35,11,5,2,0,Yes,9,,566300,Closed Lost,0
+D10807,2025-12-01,lead10807@example.com,West,Finance,Medium,248,Email Campaign,Starter,46,9,3,2,1,No,4,,447600,Closed Lost,0
+D10571,2025-12-24,lead10571@example.com,East,Finance,Large,709,Social Media,Enterprise,95,10,12,5,1,Yes,2,,2148800,Closed Won,1
+D10460,2025-11-20,lead10460@example.com,South,IT,Small,25,Email Campaign,Professional,3,9,7,2,1,No,2,,42900,Closed Lost,0
+D10823,2025-05-25,lead10823@example.com,North,Retail,Large,334,Cold Call,Enterprise,43,9,14,7,2,Yes,32,,1348200,Closed Lost,0
+D10189,2025-08-01,lead10189@example.com,West,IT,Enterprise,4430,Website,Enterprise,264,3,13,14,1,Yes,1,,7945500,Closed Won,1
+D10252,2025-02-13,lead10252@example.com,South,Manufacturing,Medium,185,Website,Enterprise,19,11,8,7,2,Yes,23,,565900,Closed Lost,0
+D10072,2025-12-12,lead10072@example.com,South,Finance,Large,277,Referral,Enterprise,39,2,8,5,1,Yes,17,Vendor C,970500,Closed Won,1
+D10665,2025-04-25,lead10665@example.com,North,IT,Small,11,Email Campaign,Starter,3,10,5,5,2,Yes,50,,31000,Closed Won,1
+D10419,2025-03-16,lead10419@example.com,West,Finance,Small,50,Cold Call,Starter,6,5,2,0,3,Yes,15,,39700,Closed Won,1
+D10337,2025-07-29,lead10337@example.com,West,Retail,Medium,103,Referral,Professional,21,7,5,8,2,Yes,5,Vendor B,300600,Closed Won,1
+D10329,2025-04-05,lead10329@example.com,North,Education,Small,31,Referral,Starter,3,11,5,3,1,No,18,,18500,Closed Lost,0
+D10351,2025-07-24,lead10351@example.com,East,Healthcare,Enterprise,1904,Trade Show,Enterprise,464,19,6,3,1,No,17,,10591600,Closed Lost,0
+D10910,2025-05-01,lead10910@example.com,North,Finance,Medium,88,Cold Call,Professional,13,1,8,4,1,Yes,1,,207900,Closed Lost,0
+D10929,2025-05-30,lead10929@example.com,East,Retail,Medium,241,Website,Enterprise,60,13,12,4,2,Yes,3,,1764100,Closed Won,1
+D10987,2025-11-30,lead10987@example.com,South,Retail,Small,44,Referral,Starter,3,14,5,5,0,No,42,Vendor A,27300,Closed Lost,0
+D10376,2025-01-30,lead10376@example.com,East,Manufacturing,Small,44,Cold Call,Starter,10,4,6,3,1,No,40,Vendor C,109700,Closed Lost,0
+D10558,2025-05-01,lead10558@example.com,South,Finance,Large,391,Website,Professional,67,4,4,5,1,Yes,0,,1018700,Closed Won,1
+D10685,2025-10-23,lead10685@example.com,North,IT,Medium,80,Trade Show,Professional,13,11,3,2,2,No,0,,185400,Closed Won,1
+D10452,2025-04-24,lead10452@example.com,North,Healthcare,Small,39,Trade Show,Starter,10,9,7,2,0,No,42,,69100,Closed Lost,0
+D10810,2025-01-20,lead10810@example.com,West,Retail,Medium,157,Social Media,Starter,15,0,10,4,1,Yes,18,,127200,Closed Lost,0
+D10506,2025-02-10,lead10506@example.com,South,IT,Medium,250,Social Media,Professional,41,2,1,6,1,Yes,10,Vendor A,719500,Closed Lost,0
+D10678,2025-12-17,lead10678@example.com,East,Manufacturing,Medium,72,Email Campaign,Enterprise,14,0,8,4,1,Yes,0,,408600,Closed Won,1
+D10834,2025-10-05,lead10834@example.com,West,Education,Small,24,Website,Starter,3,10,7,5,3,Yes,1,,26200,Closed Won,1
+D10527,2025-06-09,lead10527@example.com,South,Healthcare,Medium,227,Website,Enterprise,16,7,3,0,0,No,16,,449200,Closed Lost,0
+D10481,2025-08-08,lead10481@example.com,East,IT,Large,406,Social Media,Enterprise,46,8,5,4,1,No,18,,1476800,Closed Lost,0
+D10447,2025-12-04,lead10447@example.com,East,Finance,Large,501,Website,Professional,109,7,8,8,2,No,5,,2015000,Closed Won,1
+D10219,2025-12-11,lead10219@example.com,North,IT,Medium,121,Social Media,Professional,11,1,2,4,1,No,19,,147300,Closed Won,1
+D10240,2025-07-08,lead10240@example.com,North,Manufacturing,Medium,99,Email Campaign,Starter,16,11,5,2,1,No,22,Vendor A,142300,Closed Lost,0
+D10753,2025-03-30,lead10753@example.com,South,IT,Small,50,Email Campaign,Professional,10,2,4,2,1,No,5,Vendor A,157200,Closed Lost,0
+D10526,2025-06-10,lead10526@example.com,West,Manufacturing,Enterprise,3547,Social Media,Enterprise,500,24,7,4,0,Yes,16,,12659600,Closed Lost,0
+D10193,2025-01-26,lead10193@example.com,West,Manufacturing,Small,44,Website,Starter,10,7,5,4,5,Yes,11,Vendor C,67100,Closed Lost,0
+D10796,2025-10-31,lead10796@example.com,North,Education,Small,27,Social Media,Starter,4,8,17,10,5,Yes,6,,42000,Closed Won,1
+D10192,2025-08-29,lead10192@example.com,West,IT,Small,13,Website,Starter,3,8,5,4,1,Yes,38,,23800,Closed Lost,0
+D10509,2025-03-23,lead10509@example.com,East,Finance,Large,728,Website,Enterprise,180,10,4,6,0,Yes,15,Vendor C,5618100,Closed Lost,0
+D10436,2025-12-02,lead10436@example.com,South,IT,Small,10,Email Campaign,Starter,3,7,6,4,0,Yes,13,,25300,Closed Lost,0
+D10133,2025-05-09,lead10133@example.com,South,Manufacturing,Medium,109,Website,Professional,12,8,4,6,1,No,28,,138100,Closed Lost,0
+D10557,2025-12-08,lead10557@example.com,North,IT,Small,45,Cold Call,Professional,8,5,4,5,2,Yes,12,,127200,Closed Lost,0
+D10253,2025-06-15,lead10253@example.com,West,Retail,Large,394,Website,Enterprise,91,12,4,2,0,No,3,,2135100,Closed Lost,0
+D10672,2025-05-27,lead10672@example.com,West,Retail,Small,15,Website,Starter,3,8,9,7,2,Yes,7,,33900,Closed Lost,0
+D10902,2025-12-18,lead10902@example.com,East,,Small,14,Referral,Professional,3,1,1,1,2,Yes,2,,40300,Closed Won,1
+D10264,2025-09-13,lead10264@example.com,West,Manufacturing,Small,20,Social Media,Starter,3,3,7,4,1,No,7,,15400,Closed Lost,0
+D10071,2025-06-19,lead10071@example.com,South,Retail,Large,987,Website,Enterprise,203,16,10,12,3,Yes,8,Vendor B,3827500,Closed Won,1
+D10273,2025-09-16,lead10273@example.com,North,Healthcare,Medium,84,Website,Starter,11,4,9,4,3,Yes,5,,100500,Closed Lost,0
+D10508,2025-12-01,lead10508@example.com,North,IT,Small,15,Trade Show,Starter,3,9,5,2,1,Yes,10,,28100,Closed Won,1
+D10328,2025-10-13,lead10328@example.com,East,IT,Large,813,Email Campaign,Enterprise,189,11,5,2,0,No,3,,4657100,Closed Lost,0
+D10116,2025-06-01,lead10116@example.com,East,IT,Small,22,Website,Starter,4,11,5,4,1,No,1,,25700,Closed Lost,0
+D10324,2025-06-09,lead10324@example.com,West,Healthcare,Large,288,Social Media,Enterprise,70,0,4,4,2,Yes,1,Vendor C,1993700,Closed Lost,0
+D10958,2025-04-05,lead10958@example.com,East,Retail,Medium,167,Email Campaign,Professional,18,8,6,4,1,No,2,Vendor C,365200,Closed Lost,0
+D10664,2025-11-18,lead10664@example.com,East,Education,Medium,174,Website,Professional,40,8,3,2,2,No,22,,913200,Closed Lost,0
+D10867,2025-01-08,lead10867@example.com,East,Retail,Small,32,Cold Call,Starter,3,11,6,2,3,Yes,35,,25700,Closed Lost,0
+D10505,2025-05-02,lead10505@example.com,South,Education,Medium,97,Email Campaign,Professional,23,3,5,3,3,No,10,Vendor A,386100,Closed Won,1
+D10621,2025-05-15,lead10621@example.com,East,IT,Large,758,Website,Starter,86,5,9,6,2,Yes,12,Vendor C,671500,Closed Lost,0
+D10774,2025-04-01,lead10774@example.com,South,Retail,Small,32,Cold Call,Starter,3,3,8,5,0,Yes,6,,27000,Closed Won,1
+D10703,2025-10-16,lead10703@example.com,South,Retail,Medium,59,Website,Professional,5,0,6,0,1,No,1,,88500,Closed Lost,0
+D10446,2025-08-21,lead10446@example.com,South,IT,Medium,214,Referral,Professional,39,11,9,5,0,No,5,,526200,Closed Won,1
+D10620,2025-01-19,lead10620@example.com,East,Healthcare,Medium,217,Referral,Professional,49,6,6,7,2,No,2,,893100,Closed Won,1
+D10752,2025-02-22,lead10752@example.com,West,Education,Medium,64,Cold Call,Professional,8,1,3,3,0,Yes,15,Vendor B,112300,Closed Lost,0
+D10610,2025-03-11,lead10610@example.com,West,Finance,Small,46,Website,Starter,11,6,5,2,1,No,14,,99700,Closed Lost,0
+D10279,2025-09-11,lead10279@example.com,East,IT,Medium,199,Trade Show,Professional,19,5,4,8,3,Yes,15,,274900,Closed Won,1
+D10786,2025-08-07,lead10786@example.com,East,Retail,Medium,177,Social Media,Starter,15,7,5,6,0,No,1,,136300,Closed Lost,0
+D10868,2025-12-07,lead10868@example.com,East,IT,Small,15,Website,Starter,3,4,4,3,1,No,18,Vendor A,36100,Closed Lost,0
+D10003,2025-01-10,lead10003@example.com,East,Retail,Small,36,Referral,Professional,4,4,4,0,2,No,62,Vendor B,59300,Closed Lost,0
+D10230,2025-04-13,lead10230@example.com,West,Retail,Small,12,Trade Show,Starter,3,3,2,1,0,No,7,,28900,Closed Won,1
+D10420,2025-11-17,lead10420@example.com,South,Finance,Small,50,Cold Call,Starter,8,0,3,1,2,No,52,,74000,Closed Lost,0
+D10924,2025-07-28,lead10924@example.com,South,Finance,Small,31,Cold Call,Starter,6,12,4,5,1,Yes,1,,70500,Closed Lost,0
+D10578,2025-07-10,lead10578@example.com,West,Education,Small,50,Website,Professional,12,7,5,5,0,No,8,,145500,Closed Lost,0
+D10854,2025-05-01,lead10854@example.com,North,Finance,Medium,199,Cold Call,Professional,32,9,14,5,2,Yes,18,,592600,Closed Won,1
+D10200,2025-08-07,lead10200@example.com,South,Healthcare,Small,41,Social Media,Starter,4,10,10,4,0,No,17,Vendor A,35500,Closed Lost,0
+D10951,2025-10-08,lead10951@example.com,East,IT,Small,37,Website,Starter,5,8,4,2,2,Yes,12,Vendor B,49200,Closed Won,1
+D10516,2025-12-07,lead10516@example.com,North,Retail,Small,30,Social Media,Professional,6,1,7,7,2,Yes,17,,88200,Closed Won,1
+D10066,2025-10-19,lead10066@example.com,South,Education,Medium,217,Social Media,Professional,45,8,6,5,3,Yes,16,Vendor B,695200,Closed Won,1
+D10956,2025-11-19,lead10956@example.com,East,Retail,Medium,124,Referral,Starter,20,6,11,4,0,Yes,0,,183300,Closed Won,1
+D10041,2025-11-08,lead10041@example.com,West,Manufacturing,Small,47,Trade Show,Starter,11,13,6,3,1,Yes,72,Vendor C,92100,Closed Lost,0
+D10743,2025-04-27,lead10743@example.com,South,IT,Medium,186,Website,Professional,14,9,10,9,3,No,2,,165000,Closed Won,1
+D10515,2025-01-19,lead10515@example.com,West,,Medium,141,Referral,Starter,32,7,1,3,1,No,16,Vendor A,311000,Closed Lost,0
+D10421,2025-05-01,lead10421@example.com,South,Education,Medium,135,Social Media,Starter,31,5,7,5,2,Yes,1,,322100,Closed Won,1
+D10493,2025-02-13,lead10493@example.com,North,Education,Small,47,Website,Starter,10,5,3,4,1,No,3,,73600,Closed Lost,0
+D10563,2025-11-25,lead10563@example.com,East,Healthcare,Small,24,Referral,Starter,3,9,2,5,0,No,12,,28600,Closed Lost,0
+D10274,2025-09-19,lead10274@example.com,West,Healthcare,Small,23,Social Media,Starter,3,1,9,7,0,Yes,18,,30700,Closed Lost,0
+D10695,2025-07-27,lead10695@example.com,East,Manufacturing,Small,28,Cold Call,Starter,3,6,6,5,1,Yes,5,,29400,Closed Lost,0
+D10628,2025-11-20,lead10628@example.com,North,Manufacturing,Small,25,Email Campaign,Starter,5,0,13,8,2,Yes,14,,50800,Closed Won,1
+D10683,2025-06-09,lead10683@example.com,West,Finance,Large,259,Website,Professional,31,6,4,9,0,No,2,,425200,Closed Lost,0
+D10758,2025-03-28,lead10758@example.com,North,Education,Large,547,Referral,Professional,124,8,11,1,0,Yes,34,,2518400,Closed Lost,0
+D10178,2025-07-25,lead10178@example.com,West,IT,Medium,164,Website,Professional,40,6,2,7,1,No,30,,631500,Closed Lost,0
+D10301,2025-01-22,lead10301@example.com,West,Healthcare,Enterprise,2047,Social Media,Professional,414,18,6,0,1,No,20,,7628500,Closed Won,1
+D10038,2025-04-12,lead10038@example.com,West,Retail,Small,43,Website,Starter,9,1,4,4,2,Yes,11,,83600,Closed Lost,0
+D10479,2025-05-25,lead10479@example.com,West,Education,Medium,228,Trade Show,Professional,43,7,5,6,2,Yes,45,,806000,Closed Lost,0
+D10203,2025-06-23,lead10203@example.com,West,IT,Medium,150,Website,Professional,35,12,5,4,2,Yes,25,,578200,Closed Won,1
+D10237,2025-06-03,lead10237@example.com,South,IT,Large,681,Website,Starter,141,2,6,5,0,No,14,,1499300,Closed Lost,0
+D10150,2025-11-21,lead10150@example.com,North,IT,Large,740,Cold Call,Professional,82,15,9,6,0,Yes,4,Vendor C,1680000,Closed Lost,0
+D10218,2025-08-18,lead10218@example.com,West,Finance,Large,806,Email Campaign,Enterprise,141,11,10,11,2,No,5,Vendor B,3916000,Closed Lost,0
+D10674,2025-10-29,lead10674@example.com,West,IT,Medium,170,Referral,Starter,40,7,7,7,1,Yes,29,Vendor B,318700,Closed Won,1
+D10565,2025-06-11,lead10565@example.com,North,Finance,Enterprise,3207,Trade Show,Enterprise,170,6,5,4,3,Yes,2,Vendor A,5257400,Closed Lost,0
+D10912,2025-02-16,lead10912@example.com,North,Retail,Small,21,Trade Show,Starter,3,14,3,0,3,No,0,,23700,Closed Lost,0
+D10797,2025-07-20,lead10797@example.com,South,Education,Enterprise,4481,Social Media,Enterprise,500,26,6,4,1,No,3,,9086800,Closed Lost,0
+D10400,2025-05-11,lead10400@example.com,West,,Small,30,Cold Call,Starter,3,0,1,4,1,No,1,Vendor B,26100,Closed Lost,0
+D10303,2025-05-12,lead10303@example.com,South,IT,Small,19,Referral,Professional,4,8,3,5,1,No,3,,60000,Closed Lost,0
+D10853,2025-07-30,lead10853@example.com,South,Education,Small,20,Email Campaign,Professional,4,1,4,4,4,Yes,23,,65200,Closed Lost,0
+D10913,2025-07-17,lead10913@example.com,South,Finance,Small,27,Website,Starter,5,7,6,8,2,Yes,9,,50000,Closed Won,1
+D10668,2025-09-07,lead10668@example.com,North,Retail,Small,21,Referral,Starter,3,1,5,5,1,Yes,32,,28100,Closed Lost,0
+D10398,2025-04-16,lead10398@example.com,East,Manufacturing,Small,21,Social Media,Starter,4,8,4,3,0,No,5,,33000,Closed Lost,0
+D10389,2025-07-05,lead10389@example.com,West,Education,Small,45,Email Campaign,Starter,11,8,6,7,0,Yes,9,,96300,Closed Lost,0
+D10410,2025-10-09,lead10410@example.com,South,IT,Small,17,Referral,Starter,3,14,8,0,0,No,24,,32800,Closed Lost,0
+D10388,2025-07-30,lead10388@example.com,East,Finance,Enterprise,3978,Email Campaign,Starter,500,28,9,7,3,Yes,20,,3827300,Closed Lost,0
+D10535,2025-03-16,lead10535@example.com,West,Retail,Medium,76,Email Campaign,Starter,15,8,5,7,3,Yes,77,,115200,Closed Lost,0
+D10391,2025-01-10,lead10391@example.com,North,IT,Small,22,Cold Call,Starter,4,4,4,4,0,No,13,Vendor B,39400,Closed Lost,0
+D10829,2025-06-10,lead10829@example.com,North,Manufacturing,Medium,92,Email Campaign,Enterprise,7,8,4,2,1,No,2,Vendor B,212300,Closed Lost,0
+D10353,2025-11-13,lead10353@example.com,South,IT,Large,419,Website,Professional,67,8,2,5,2,Yes,11,,968900,Closed Lost,0
+D10194,2025-07-19,lead10194@example.com,South,Retail,Small,50,Email Campaign,Starter,8,0,5,5,1,No,52,,72600,Closed Lost,0
+D10236,2025-07-22,lead10236@example.com,South,Healthcare,Small,15,Social Media,Starter,3,8,5,4,0,No,15,,38000,Closed Lost,0
+D10611,2025-04-14,lead10611@example.com,West,Manufacturing,Small,17,Trade Show,Starter,3,6,5,5,1,No,8,Vendor C,27600,Closed Lost,0
+D10831,2025-05-18,lead10831@example.com,West,Healthcare,Small,26,Cold Call,Starter,3,9,9,7,6,Yes,2,Vendor C,25400,Closed Won,1
+D10056,2025-08-06,lead10056@example.com,West,Healthcare,Medium,127,Cold Call,Professional,12,3,5,1,0,Yes,18,,206300,Closed Won,1
+D10669,2025-07-03,lead10669@example.com,North,Healthcare,Small,10,Website,Professional,3,2,6,5,2,Yes,6,,48100,Closed Lost,0
+D10097,2025-02-26,lead10097@example.com,South,Retail,Medium,75,Cold Call,Professional,11,1,3,5,3,Yes,9,,168500,Closed Lost,0
+D10142,2025-07-26,lead10142@example.com,West,Retail,Small,50,Referral,Starter,8,8,8,2,0,No,4,Vendor B,90500,Closed Lost,0
+D10696,2025-03-15,lead10696@example.com,North,Education,Small,14,Website,Starter,3,11,5,8,1,Yes,1,,30600,Closed Lost,0
+D10857,2025-01-20,lead10857@example.com,North,Healthcare,Small,50,Website,Starter,3,7,8,4,1,No,16,Vendor C,32500,Closed Won,1
+D10541,2025-02-04,lead10541@example.com,West,Manufacturing,Small,22,Social Media,Starter,3,0,8,3,5,Yes,12,,22600,Closed Won,1
+D10568,2025-09-12,lead10568@example.com,West,,Small,32,Cold Call,Starter,8,9,5,5,0,No,14,Vendor A,63100,Closed Lost,0
+D10121,2025-11-15,lead10121@example.com,West,IT,Small,38,Email Campaign,Starter,8,8,9,7,3,Yes,60,Vendor B,60500,Closed Lost,0
+D10597,2025-03-24,lead10597@example.com,West,Education,Small,41,Email Campaign,Professional,3,0,3,8,0,Yes,18,Vendor B,60100,Closed Won,1
+D10504,2025-03-01,lead10504@example.com,North,Retail,Medium,169,Email Campaign,Professional,15,11,3,3,1,Yes,25,,184800,Closed Lost,0
+D10063,2025-12-08,lead10063@example.com,East,IT,Medium,235,Referral,Starter,17,1,2,4,3,No,4,Vendor B,168300,Closed Lost,0
+D10757,2025-10-23,lead10757@example.com,East,IT,Small,30,Referral,Starter,5,0,10,8,6,Yes,4,,45800,Closed Won,1
+D10443,2025-08-15,lead10443@example.com,South,Finance,Medium,75,Email Campaign,Enterprise,7,7,8,3,1,Yes,32,,243300,Closed Lost,0
+D10415,2025-05-29,lead10415@example.com,South,IT,Medium,217,Cold Call,Enterprise,22,0,8,3,3,Yes,9,Vendor B,727400,Closed Lost,0
+D10004,2025-08-22,lead10004@example.com,South,IT,Large,411,Email Campaign,Professional,52,4,4,4,2,No,3,Vendor B,857400,Closed Lost,0
+D10059,2025-08-31,lead10059@example.com,South,Retail,Small,23,Social Media,Professional,4,7,4,1,2,No,20,,61700,Closed Lost,0
+D10224,2025-05-04,lead10224@example.com,East,Retail,Large,761,Referral,Professional,101,8,4,3,2,No,53,Vendor C,1376100,Closed Lost,0
+D10614,2025-07-26,lead10614@example.com,North,Education,Small,20,Social Media,Starter,3,1,11,8,1,Yes,9,,31400,Closed Lost,0
+D10102,2025-08-15,lead10102@example.com,North,Manufacturing,Medium,78,Referral,Professional,19,0,5,6,0,No,0,,322200,Closed Lost,0
+D10718,2025-04-15,lead10718@example.com,West,Education,Medium,57,Website,Starter,5,0,4,6,3,No,8,Vendor A,43900,Closed Lost,0
+D10222,2025-08-28,lead10222@example.com,South,IT,Small,28,Cold Call,Professional,3,3,4,2,0,No,42,,44000,Closed Lost,0
+D10456,2025-12-23,lead10456@example.com,South,Healthcare,Large,758,Social Media,Professional,114,6,6,5,0,No,38,,1730200,Closed Lost,0
+D10005,2025-05-14,lead10005@example.com,North,IT,Enterprise,1024,Email Campaign,Enterprise,245,13,9,4,1,Yes,21,,6353500,Closed Lost,0
+D10053,2025-03-02,lead10053@example.com,North,Healthcare,Small,12,Social Media,Professional,3,13,16,5,3,Yes,4,Vendor C,47100,Closed Won,1
+D10018,2025-08-27,lead10018@example.com,South,Manufacturing,Small,17,Trade Show,Starter,3,4,5,4,1,No,2,,27500,Closed Won,1
+D10911,2025-06-30,lead10911@example.com,South,Education,Small,46,Website,Professional,3,5,6,5,0,No,21,,48000,Closed Lost,0
+D10983,2025-07-17,lead10983@example.com,West,Retail,Small,13,Social Media,Starter,3,11,6,4,4,Yes,5,,26400,Closed Lost,0
+D10307,2025-04-12,lead10307@example.com,West,Retail,Large,284,Email Campaign,Enterprise,39,6,3,1,1,Yes,13,,1170600,Closed Won,1
+D10661,2025-05-29,lead10661@example.com,East,Manufacturing,Large,878,Referral,Professional,63,5,5,4,1,No,8,,924000,Closed Won,1
+D10156,2025-12-12,lead10156@example.com,North,Healthcare,Small,13,Website,Professional,3,3,4,3,0,No,10,,49800,Closed Lost,0
+D10819,2025-05-04,lead10819@example.com,East,IT,Large,780,Trade Show,Professional,137,2,6,9,1,No,7,,2256300,Closed Lost,0
+D10675,2025-12-23,lead10675@example.com,North,Education,Large,787,Website,Professional,155,12,0,2,1,No,11,Vendor C,2694000,Closed Lost,0
+D10249,2025-11-10,lead10249@example.com,East,IT,Small,19,Trade Show,Professional,3,1,6,8,0,No,4,,42500,Closed Won,1
+D10250,2025-04-25,lead10250@example.com,North,Retail,Small,28,Email Campaign,Starter,4,3,6,7,2,No,19,Vendor C,35700,Closed Lost,0
+D10359,2025-12-02,lead10359@example.com,South,Retail,Small,10,Cold Call,Starter,3,10,10,2,2,Yes,1,Vendor C,34900,Closed Lost,0
+D10772,2025-04-22,lead10772@example.com,South,Healthcare,Small,22,Cold Call,Professional,3,6,3,2,0,No,23,Vendor A,54800,Closed Lost,0
+D10431,2025-02-05,lead10431@example.com,East,Finance,Enterprise,2347,Website,Professional,242,6,5,3,0,No,12,,3184200,Closed Lost,0
+D10442,2025-06-06,lead10442@example.com,East,IT,Large,648,Trade Show,Professional,87,6,6,6,0,No,27,,1062300,Closed Lost,0
+D10882,2025-09-13,lead10882@example.com,West,Education,Medium,153,Referral,Professional,19,13,4,2,0,No,2,,207900,Closed Lost,0
+D10843,2025-02-07,lead10843@example.com,South,Retail,Large,852,Cold Call,Starter,114,14,2,1,0,No,38,,1050400,Closed Lost,0
+D10031,2025-08-24,lead10031@example.com,South,Manufacturing,Small,13,Referral,Starter,3,4,6,5,1,No,2,Vendor A,31200,Closed Won,1
+D10282,2025-08-09,lead10282@example.com,East,IT,Large,858,Referral,Enterprise,137,10,6,4,0,No,13,Vendor B,4065300,Closed Lost,0
+D10673,2025-11-05,lead10673@example.com,South,Healthcare,Medium,107,Trade Show,Starter,19,3,12,4,0,No,13,,158800,Closed Lost,0
+D10960,2025-11-03,lead10960@example.com,North,Finance,Medium,57,Cold Call,Professional,6,5,10,2,0,Yes,13,,99600,Closed Lost,0
+D10118,2025-01-01,lead10118@example.com,North,Healthcare,Enterprise,4144,Cold Call,Enterprise,500,20,4,4,3,No,15,Vendor C,12846900,Closed Lost,0
+D10898,2025-08-11,lead10898@example.com,East,Finance,Large,564,Email Campaign,Professional,97,8,3,10,4,Yes,31,,1246700,Closed Lost,0
+D10117,2025-10-18,lead10117@example.com,West,Retail,Small,27,Email Campaign,Professional,3,1,2,1,2,Yes,5,,46200,Closed Lost,0
+D10581,2025-04-30,lead10581@example.com,South,Manufacturing,Small,23,Website,Starter,4,1,6,7,1,No,38,,44000,Closed Lost,0
+D10663,2025-10-20,lead10663@example.com,North,Manufacturing,Large,348,Email Campaign,Starter,45,3,4,4,1,Yes,16,,396400,Closed Won,1
+D10292,2025-03-21,lead10292@example.com,West,IT,Large,694,Website,Enterprise,147,6,5,6,3,Yes,0,,4125900,Closed Won,1
+D10028,2025-10-02,lead10028@example.com,West,IT,Enterprise,3819,Social Media,Professional,500,21,5,7,0,No,4,,8358000,Closed Lost,0
+D10382,2025-02-28,lead10382@example.com,South,IT,Small,Unknown,Social Media,Starter,10,1,7,4,3,No,11,Vendor C,105100,Closed Won,1
+D10308,2025-03-29,lead10308@example.com,East,,Large,953,Referral,Enterprise,203,15,4,10,0,No,10,,4808900,Closed Won,1
+D10626,2025-07-06,lead10626@example.com,East,Retail,Medium,221,Email Campaign,Professional,47,10,8,5,0,Yes,16,,584100,Closed Lost,0
+D10593,2025-01-23,lead10593@example.com,South,Manufacturing,Large,487,Email Campaign,Starter,59,4,5,1,0,Yes,0,,685300,Closed Lost,0
+D10201,2025-09-25,lead10201@example.com,East,Education,Small,34,Website,Starter,5,0,6,5,2,No,17,,56200,Closed Lost,0
+D10569,2025-02-21,lead10569@example.com,East,IT,Large,799,Referral,Professional,166,4,4,3,2,No,3,Vendor C,2272300,Closed Won,1
+D10386,2025-06-18,lead10386@example.com,South,Healthcare,Small,24,Referral,Starter,3,2,5,4,0,No,13,,25400,Closed Won,1
+D10864,2025-01-28,lead10864@example.com,South,Retail,Small,30,Website,Starter,4,7,4,3,1,Yes,30,,36900,Closed Lost,0
+D10659,2025-05-25,lead10659@example.com,East,Retail,Large,476,Trade Show,Enterprise,93,6,0,2,1,No,2,,2129600,Closed Won,1
+D10900,2025-08-08,lead10900@example.com,South,Manufacturing,Medium,110,Email Campaign,Starter,27,1,2,1,0,No,15,Vendor A,249000,Closed Lost,0
+D10793,2025-02-21,lead10793@example.com,East,Education,Small,39,Cold Call,Professional,9,5,4,3,0,No,12,,131900,Closed Lost,0
+D10724,2025-03-02,lead10724@example.com,South,Retail,Large,475,Website,Enterprise,39,10,5,8,2,Yes,1,,845800,Closed Won,1
+D10315,2025-04-08,lead10315@example.com,West,Education,Small,46,Trade Show,Enterprise,5,8,9,4,3,Yes,22,Vendor A,152300,Closed Lost,0
+D10893,2025-01-13,lead10893@example.com,South,Manufacturing,Large,479,Cold Call,Professional,35,11,9,4,0,Yes,6,Vendor A,596900,Closed Lost,0
+D10281,2025-08-09,lead10281@example.com,South,Manufacturing,Large,731,Website,Professional,117,7,6,0,0,No,43,,1530400,Closed Lost,0
+D10946,2025-03-13,lead10946@example.com,North,Manufacturing,Small,18,Trade Show,Starter,3,12,6,3,0,No,4,Vendor A,24500,Closed Lost,0
+D10755,2025-03-21,lead10755@example.com,South,IT,Medium,187,Email Campaign,Starter,17,6,10,2,0,No,3,Vendor A,164300,Closed Lost,0
+D10354,2025-11-08,lead10354@example.com,South,Healthcare,Large,605,Social Media,Enterprise,145,9,5,3,0,No,16,,2679200,Closed Lost,0
+D10642,2025-11-04,lead10642@example.com,North,Manufacturing,Medium,124,Cold Call,Professional,17,11,5,5,0,Yes,11,Vendor C,290300,Closed Lost,0
+D10208,2025-05-28,lead10208@example.com,North,IT,Small,18,Social Media,Professional,3,6,8,6,2,Yes,10,,51700,Closed Won,1
+D10380,2025-04-28,lead10380@example.com,North,Healthcare,Small,12,Social Media,Starter,3,4,6,6,0,No,22,,29500,Closed Lost,0
+D10879,2025-03-23,lead10879@example.com,North,IT,Enterprise,4880,Trade Show,Enterprise,500,16,4,3,1,No,0,,11722500,Closed Lost,0
+D10413,2025-07-14,lead10413@example.com,North,Manufacturing,Small,35,Email Campaign,Professional,9,0,4,2,1,Yes,2,,135300,Closed Lost,0
+D10790,2025-08-22,lead10790@example.com,South,Education,Enterprise,4792,Social Media,Enterprise,378,19,5,4,2,No,7,,10156300,Closed Lost,0
+D10024,2025-12-02,lead10024@example.com,East,IT,Enterprise,1463,Website,Professional,255,13,4,0,1,No,14,,3373300,Closed Lost,0
+D10341,2025-05-13,lead10341@example.com,North,Healthcare,Small,31,Website,Starter,3,0,3,6,1,No,72,,32400,Closed Lost,0
+D10692,2025-07-12,lead10692@example.com,South,Manufacturing,Small,34,Social Media,Starter,6,0,3,2,0,No,13,,47700,Closed Lost,0
+D10636,2025-07-11,lead10636@example.com,South,Retail,Medium,182,Cold Call,Starter,14,4,5,6,1,No,4,Vendor B,145200,Closed Lost,0
+D10155,2025-02-08,lead10155@example.com,West,Manufacturing,Medium,144,Cold Call,Professional,31,1,2,0,1,No,4,,462300,Closed Lost,0
+D10855,2025-09-20,lead10855@example.com,North,Healthcare,Small,39,Cold Call,Starter,3,7,2,3,1,No,2,,27200,Closed Lost,0
+D10554,2025-01-04,lead10554@example.com,North,Retail,Enterprise,2422,Email Campaign,Professional,500,24,8,2,2,No,7,Vendor C,8095500,Closed Lost,0
+D10725,2025-04-25,lead10725@example.com,West,Healthcare,Enterprise,1142,Cold Call,Professional,275,21,2,5,0,Yes,17,Vendor A,3153600,Closed Won,1
+D10729,2025-05-24,lead10729@example.com,West,Manufacturing,Medium,134,Referral,Starter,23,9,4,2,1,Yes,45,,190200,Closed Lost,0
+D10784,2025-05-15,lead10784@example.com,South,Retail,Small,10,Social Media,Starter,3,1,5,2,0,No,14,,34400,Closed Won,1
+D10323,2025-04-12,lead10323@example.com,West,Retail,Large,535,Website,Professional,108,9,4,5,1,No,27,Vendor C,1370600,Closed Lost,0
+D10771,2025-06-11,lead10771@example.com,North,Manufacturing,Small,15,Referral,Starter,4,13,5,3,0,No,4,,44700,Closed Won,1
+D10599,2025-08-02,lead10599@example.com,South,Retail,Enterprise,1752,Email Campaign,Enterprise,292,22,4,2,0,No,21,Vendor A,7417100,Closed Lost,0
+D10583,2025-06-23,lead10583@example.com,South,Manufacturing,Medium,115,Website,Starter,20,11,9,6,2,No,3,,175000,Closed Lost,0
+D10566,2025-02-12,lead10566@example.com,South,Healthcare,Large,542,Referral,Enterprise,79,6,5,4,1,No,37,Vendor C,2311900,Closed Lost,0
+D10263,2025-12-04,lead10263@example.com,West,IT,Large,547,Cold Call,Professional,77,7,11,7,3,Yes,12,,1605500,Closed Won,1
+D10458,2025-07-21,lead10458@example.com,North,Finance,Medium,181,Email Campaign,Professional,38,11,8,5,1,Yes,7,,601300,Closed Won,1
+D10083,2025-05-31,lead10083@example.com,South,IT,Small,19,Website,Starter,3,7,8,5,4,Yes,4,Vendor C,28200,Closed Won,1
+D10564,2025-03-04,lead10564@example.com,East,Healthcare,Small,42,Website,Starter,8,13,1,3,0,No,16,,66400,Closed Lost,0
+D10408,2025-09-29,lead10408@example.com,West,Manufacturing,Enterprise,3017,Cold Call,Enterprise,421,15,9,4,1,Yes,9,,11898600,Closed Lost,0
+D10453,2025-07-09,lead10453@example.com,South,Retail,Large,895,Referral,Enterprise,216,6,6,2,1,Yes,4,Vendor A,6258100,Closed Lost,0
+D10465,2025-10-27,lead10465@example.com,North,IT,Small,21,Email Campaign,Starter,5,11,4,3,2,No,7,Vendor B,40400,Closed Lost,0
+D10962,2025-03-26,lead10962@example.com,West,Healthcare,Small,21,Referral,Starter,4,7,9,7,2,No,26,,27100,Closed Lost,0
+D10548,2025-09-27,lead10548@example.com,East,Retail,Medium,214,Referral,Starter,33,1,6,4,2,No,5,,410400,Closed Lost,0
+D10039,2025-02-23,lead10039@example.com,North,IT,Small,10,Trade Show,Starter,3,14,6,2,0,Yes,16,,28000,Closed Lost,0
+D10418,2025-11-23,lead10418@example.com,North,Education,Enterprise,3232,Cold Call,Enterprise,243,12,7,4,2,Yes,4,,5190000,Closed Lost,0
+D10164,2025-09-03,lead10164@example.com,West,Manufacturing,Medium,153,Referral,Professional,13,12,5,6,1,Yes,4,,175700,Closed Won,1
+D10334,2025-12-19,lead10334@example.com,East,Manufacturing,Small,38,Website,Starter,3,8,8,5,3,No,6,,23000,Closed Won,1
+D10011,2025-10-31,lead10011@example.com,North,Manufacturing,Medium,65,Trade Show,Starter,14,6,3,5,2,No,21,,137100,Closed Lost,0
+D10471,2025-07-06,lead10471@example.com,West,Manufacturing,Medium,215,Social Media,Professional,52,4,9,4,1,Yes,7,,1095800,Closed Lost,0
+D10033,2025-08-28,lead10033@example.com,West,IT,Small,32,Email Campaign,Starter,4,1,3,6,1,No,6,,37200,Closed Lost,0
+D10572,2025-11-18,lead10572@example.com,West,Healthcare,Enterprise,1832,Email Campaign,Enterprise,196,14,3,1,2,Yes,12,,4884100,Closed Lost,0
+D10872,2025-02-23,lead10872@example.com,West,Manufacturing,Medium,195,Email Campaign,Professional,28,15,8,3,2,No,4,,395300,Closed Lost,0
+D10383,2025-12-25,lead10383@example.com,North,,Small,17,Website,Professional,4,2,7,3,1,No,1,Vendor A,68200,Closed Lost,0
+D10602,2025-09-29,lead10602@example.com,South,IT,Small,12,Website,Professional,3,5,9,3,1,No,45,Vendor B,43500,Closed Lost,0
+D10552,2025-08-04,lead10552@example.com,South,Manufacturing,Medium,200,Website,Professional,14,0,2,7,0,No,34,,213000,Closed Lost,0
+D10909,2025-04-30,lead10909@example.com,East,Manufacturing,Medium,172,Cold Call,Professional,39,0,3,1,1,No,90,,778300,Closed Lost,0
+D10904,2025-02-02,lead10904@example.com,East,Manufacturing,Small,47,Email Campaign,Starter,7,2,17,3,2,Yes,7,,72100,Closed Won,1
+D10379,2025-05-29,lead10379@example.com,East,Retail,Medium,130,Email Campaign,Professional,23,8,6,6,3,No,11,,412800,Closed Lost,0
+D10090,2025-03-25,lead10090@example.com,East,Education,Medium,182,Website,Starter,34,9,3,3,0,No,15,,273100,Closed Lost,0
+D10214,2025-08-10,lead10214@example.com,East,Retail,Large,691,Website,Professional,56,9,7,4,0,No,3,,711300,Closed Lost,0
+D10947,2025-09-02,lead10947@example.com,North,IT,Small,39,Social Media,Starter,9,0,6,8,0,No,7,,96800,Closed Lost,0
+D10134,2025-01-22,lead10134@example.com,West,Finance,Large,484,Email Campaign,Enterprise,29,4,1,4,1,No,33,,940400,Closed Lost,0
+D10347,2025-09-09,lead10347@example.com,East,Retail,Large,429,Website,Enterprise,89,18,8,4,4,No,13,,1742900,Closed Lost,0
+D10008,2025-05-16,lead10008@example.com,South,Healthcare,Medium,85,Website,Professional,20,1,8,3,1,Yes,2,Vendor C,333400,Closed Won,1
+D10766,2025-06-22,lead10766@example.com,South,Finance,Large,323,Social Media,Professional,51,3,0,3,1,Yes,6,,866500,Closed Lost,0
+D10321,2025-11-13,lead10321@example.com,North,Education,Small,15,Social Media,Starter,3,0,12,5,0,No,3,,39000,Closed Lost,0
+D10778,2025-08-07,lead10778@example.com,North,IT,Medium,89,Social Media,Professional,18,3,8,2,2,Yes,25,,297000,Closed Lost,0
+D10188,2025-10-15,lead10188@example.com,South,Retail,Medium,181,Referral,Professional,23,1,4,3,2,Yes,38,,335800,Closed Lost,0
+D10305,2025-01-18,lead10305@example.com,North,Healthcare,Small,47,Website,Starter,5,1,13,4,3,Yes,3,,43300,Closed Lost,0
+D10032,2025-10-29,lead10032@example.com,East,Healthcare,Small,22,Referral,Starter,3,4,3,6,2,No,5,,23900,Closed Lost,0
+D10715,2025-05-05,lead10715@example.com,South,IT,Enterprise,4379,Website,Enterprise,316,7,12,5,3,Yes,3,Vendor B,8132500,Closed Lost,0
+D10241,2025-12-26,lead10241@example.com,North,Manufacturing,Small,40,Cold Call,Professional,9,5,4,7,0,No,2,,199100,Closed Lost,0
+D10723,2025-04-01,lead10723@example.com,North,Manufacturing,Small,27,Website,Starter,6,5,4,3,0,No,12,,62100,Closed Lost,0
+D10175,2025-07-22,lead10175@example.com,West,IT,Medium,123,Website,Professional,28,3,7,7,2,Yes,2,,421400,Closed Lost,0
+D10246,2025-05-10,lead10246@example.com,South,IT,Enterprise,4891,Cold Call,Enterprise,500,30,6,7,1,Yes,34,,10491500,Closed Lost,0
+D10057,2025-04-30,lead10057@example.com,West,Finance,Large,922,Cold Call,Enterprise,125,9,12,9,2,Yes,10,,2815700,Closed Lost,0
+D10747,2025-05-22,lead10747@example.com,West,Retail,Small,12,Trade Show,Starter,3,6,3,2,0,No,8,,26900,Closed Lost,0
+D10146,2025-10-10,lead10146@example.com,South,Healthcare,Small,45,Referral,Starter,5,0,4,3,2,No,4,,39700,Closed Lost,0
+D10091,2025-07-17,lead10091@example.com,South,IT,Large,701,Social Media,Enterprise,131,10,6,2,0,No,4,,3444500,Closed Lost,0
+D10393,2025-05-27,lead10393@example.com,South,Healthcare,Medium,100,Social Media,Starter,12,7,6,5,0,No,43,,129100,Closed Lost,0
+D10311,2025-02-23,lead10311@example.com,North,Retail,Enterprise,1291,Social Media,Enterprise,249,5,4,1,0,No,59,,7632500,Closed Lost,0
+D10360,2025-04-19,lead10360@example.com,South,Retail,Medium,171,Cold Call,Starter,26,,3,4,1,No,5,Vendor B,213300,Closed Lost,0
+D10094,2025-07-31,lead10094@example.com,West,Retail,Medium,176,Referral,Starter,21,4,7,2,3,No,10,,217200,Closed Won,1
+D10830,2025-05-24,lead10830@example.com,East,Healthcare,Small,10,Email Campaign,Starter,3,0,1,4,1,No,8,,30300,Closed Lost,0
+D10895,2025-10-06,lead10895@example.com,West,Retail,Medium,235,Referral,Enterprise,51,9,2,1,1,No,17,,1033900,Closed Lost,0
+D10377,2025-03-25,lead10377@example.com,West,Retail,Large,931,Cold Call,Professional,83,11,10,3,1,Yes,0,Vendor C,1287400,Closed Lost,0
+D10244,2025-11-18,lead10244@example.com,East,Healthcare,Small,28,Cold Call,Enterprise,4,0,4,3,1,Yes,8,Vendor C,110300,Closed Lost,0
+D10816,2025-09-20,lead10816@example.com,South,Manufacturing,Medium,134,Email Campaign,Professional,19,3,4,11,1,No,1,,281600,Closed Lost,0
+D10088,2025-09-13,lead10088@example.com,North,IT,Enterprise,4855,Email Campaign,Professional,500,18,6,2,1,Yes,9,Vendor A,7757900,Closed Lost,0
+D10215,2025-08-04,lead10215@example.com,South,Education,Medium,193,Social Media,Enterprise,21,0,2,2,2,Yes,3,Vendor C,622600,Closed Lost,0
+D10970,2025-01-28,lead10970@example.com,South,Healthcare,Enterprise,4516,Website,Enterprise,500,19,2,2,2,Yes,3,,12221100,Closed Lost,0
+D10174,2025-06-29,lead10174@example.com,West,Retail,Small,47,Website,Professional,4,0,4,4,1,Yes,3,,56800,Closed Lost,0
+D10426,2025-04-06,lead10426@example.com,West,Finance,Medium,51,Website,Professional,12,6,6,3,2,Yes,0,,190700,Closed Won,1
+D10770,2025-06-08,lead10770@example.com,South,Retail,Medium,194,Email Campaign,Starter,16,9,6,5,2,Yes,6,,152400,Closed Won,1
+D10119,2025-01-15,lead10119@example.com,West,Manufacturing,Medium,117,Email Campaign,Enterprise,13,4,7,3,2,Yes,4,,331100,Closed Won,1
+D10120,2025-10-17,lead10120@example.com,East,IT,Small,36,Social Media,Starter,4,7,5,6,1,Yes,3,,48200,Closed Won,1
+D10903,2025-04-11,lead10903@example.com,North,IT,Small,13,Email Campaign,Professional,3,6,9,6,1,No,11,,42500,Closed Won,1
+D10001,2025-11-07,lead10001@example.com,West,Manufacturing,Small,43,Website,Starter,5,0,3,5,1,No,1,,53800,Closed Lost,0
+D10395,2025-08-01,lead10395@example.com,East,Retail,Enterprise,4955,Email Campaign,Enterprise,476,16,6,8,1,No,34,,10171300,Closed Lost,0
+D10402,2025-10-10,lead10402@example.com,West,Retail,Small,35,Social Media,Starter,5,1,4,2,0,No,13,,45500,Closed Lost,0
+D10405,2025-01-09,lead10405@example.com,East,Finance,Small,45,Website,Starter,9,2,3,4,0,No,11,,76300,Closed Lost,0
+D10612,2025-04-27,lead10612@example.com,East,Healthcare,Medium,83,Website,Professional,20,1,5,2,0,No,1,,373500,Closed Lost,0
+D10619,2025-01-27,lead10619@example.com,South,Retail,Small,49,Cold Call,Starter,5,3,14,7,3,Yes,2,Vendor C,41900,Closed Won,1
+D10163,2025-02-07,lead10163@example.com,West,IT,Medium,218,Social Media,Professional,15,14,4,1,0,No,24,,253600,Closed Lost,0
+D10115,2025-12-09,lead10115@example.com,East,Finance,Medium,165,Email Campaign,Professional,19,1,3,6,0,No,6,,423300,Closed Lost,0
+D10151,2025-12-17,lead10151@example.com,North,Retail,Small,13,Cold Call,Professional,3,6,6,4,1,Yes,1,,41200,Closed Lost,0
+D10937,2025-08-22,lead10937@example.com,North,Finance,Medium,247,Trade Show,Professional,35,6,7,6,1,No,7,,636100,Closed Won,1
+D10806,2025-05-25,lead10806@example.com,West,Retail,Medium,221,Social Media,Professional,13,9,9,9,2,No,7,,167100,Closed Won,1
+D10860,2025-11-18,lead10860@example.com,North,Finance,Small,44,Website,Starter,11,2,6,1,0,No,0,,87900,Closed Lost,0
+D10369,2025-09-21,lead10369@example.com,North,Manufacturing,Small,38,Cold Call,Starter,7,8,5,4,3,Yes,10,Vendor A,59300,Closed Lost,0
+D10544,2025-12-09,lead10544@example.com,North,IT,Small,21,Referral,Starter,4,13,12,5,1,Yes,18,,34000,Closed Won,1
+D10478,2025-05-14,lead10478@example.com,West,Manufacturing,Small,36,Social Media,Professional,9,5,9,4,1,No,0,,98000,Closed Lost,0
+D10533,2025-10-11,lead10533@example.com,East,Retail,Small,11,Website,Starter,3,7,2,7,1,No,14,Vendor C,32100,Closed Lost,0
+D10976,2025-07-01,lead10976@example.com,South,Retail,Small,38,Email Campaign,Professional,4,4,3,3,0,Yes,34,,72700,Closed Lost,0
+D10586,2025-11-29,lead10586@example.com,North,Finance,Small,35,Cold Call,Professional,6,9,14,2,0,No,8,Vendor B,89200,Closed Lost,0
+D10948,2025-11-16,lead10948@example.com,North,Manufacturing,Small,50,Trade Show,Professional,10,3,4,3,0,No,27,,176700,Closed Lost,0
+D10259,2025-05-03,lead10259@example.com,West,Education,Small,27,Trade Show,Professional,6,7,9,0,2,No,35,,91100,Closed Lost,0
+D10838,2025-01-31,lead10838@example.com,West,Manufacturing,Medium,204,Website,Professional,47,13,7,5,3,Yes,3,,660100,Closed Won,1
+D10136,2025-05-11,lead10136@example.com,South,Manufacturing,Medium,197,Referral,Professional,10,7,10,4,4,Yes,28,,127700,Closed Won,1
+D10917,2025-08-05,lead10917@example.com,North,Education,Large,350,Website,Enterprise,30,1,3,3,1,No,10,,653300,Closed Lost,0
+D10631,2025-03-13,lead10631@example.com,North,Manufacturing,Medium,234,Email Campaign,Enterprise,30,3,9,3,0,No,90,,876100,Closed Lost,0
+D10792,2025-09-06,lead10792@example.com,South,IT,Medium,239,Referral,Professional,51,2,5,4,0,Yes,10,,703200,Closed Won,1
+D10502,2025-12-29,lead10502@example.com,East,Education,Small,27,Referral,Starter,6,4,1,7,0,No,15,Vendor A,52700,Closed Lost,0
+D10539,2025-01-24,lead10539@example.com,North,Education,Small,30,Website,Professional,3,2,8,7,2,No,30,,50600,Closed Lost,0
+D10650,2025-07-09,lead10650@example.com,North,Education,Small,29,Email Campaign,Professional,3,,10,10,5,Yes,0,Vendor B,53200,Closed Won,1
+D10582,2025-06-02,lead10582@example.com,North,Finance,Enterprise,2848,Website,Professional,500,17,5,1,2,No,17,,6533600,Closed Won,1
+D10344,2025-05-03,lead10344@example.com,North,Finance,Small,39,Website,Professional,4,10,3,3,1,No,4,,55400,Closed Lost,0
+D10884,2025-06-22,lead10884@example.com,East,Education,Large,699,Website,Professional,133,10,3,4,0,No,67,Vendor C,2008700,Closed Lost,0
+D10832,2025-01-10,lead10832@example.com,East,Healthcare,Small,36,Cold Call,Starter,3,4,8,5,3,Yes,8,,35500,Closed Won,1
+D10294,2025-02-11,lead10294@example.com,West,IT,Small,26,Social Media,Enterprise,3,0,6,5,2,No,41,,80100,Closed Lost,0
+D10365,2025-03-24,lead10365@example.com,South,Retail,Medium,117,Cold Call,Professional,24,9,3,3,1,No,9,,420700,Closed Lost,0
+D10624,2025-11-04,lead10624@example.com,South,Healthcare,Small,34,Website,Starter,3,0,5,3,0,No,45,,21100,Closed Lost,0
+D10015,2025-09-21,lead10015@example.com,South,IT,Small,39,Social Media,Enterprise,6,5,8,5,3,No,8,Vendor A,164500,Closed Lost,0
+D10087,2025-02-08,lead10087@example.com,East,Finance,Small,18,Website,Starter,3,6,11,9,1,Yes,4,,26600,Closed Won,1
+D10371,2025-10-22,lead10371@example.com,East,Healthcare,Large,968,Email Campaign,Enterprise,99,13,2,3,0,No,5,Vendor A,2153300,Closed Lost,0
+D10166,2025-06-27,lead10166@example.com,West,Finance,Medium,162,Website,Starter,38,12,1,4,1,Yes,21,,314700,Closed Won,1
+D10873,2025-11-27,lead10873@example.com,North,Manufacturing,Medium,249,Email Campaign,Starter,16,,6,1,0,Yes,5,,120400,Closed Lost,0
+D10336,2025-01-12,lead10336@example.com,South,Education,Small,50,Social Media,Starter,4,6,2,2,0,No,6,,33200,Closed Lost,0
+D10060,2025-04-20,lead10060@example.com,West,Retail,Small,37,Website,Professional,8,3,10,4,2,Yes,2,Vendor B,127600,Closed Won,1
+D10355,2025-04-16,lead10355@example.com,West,Healthcare,Medium,211,Email Campaign,Starter,39,10,8,6,1,Yes,27,,294200,Closed Won,1
+D10425,2025-03-29,lead10425@example.com,East,Retail,Medium,201,Email Campaign,Starter,42,10,6,10,0,No,33,,481200,Closed Lost,0
+D10293,2025-01-17,lead10293@example.com,West,Healthcare,Medium,198,Website,Professional,40,6,9,2,0,Yes,1,,643400,Closed Lost,0
+D10042,2025-07-11,lead10042@example.com,North,Finance,Enterprise,4118,Website,Enterprise,500,24,3,3,1,No,40,,9570100,Closed Lost,0
+D10330,2025-05-14,lead10330@example.com,West,Finance,Large,866,Email Campaign,Professional,215,5,11,4,0,No,5,,3402200,Closed Lost,0
+D10430,2025-01-08,lead10430@example.com,West,IT,Medium,103,Website,Starter,14,0,1,2,1,No,3,,140400,Closed Won,1
+D10080,2025-04-27,lead10080@example.com,East,Finance,Small,32,Website,Starter,3,7,7,8,0,Yes,5,,26400,Closed Won,1
+D10029,2025-02-13,lead10029@example.com,West,IT,Medium,151,Website,Professional,24,4,1,3,0,No,7,,411400,Closed Lost,0
+D10255,2025-04-16,lead10255@example.com,South,Retail,Medium,53,Email Campaign,Professional,12,0,3,1,1,No,25,Vendor A,147600,Closed Lost,0
+D10745,2025-12-12,lead10745@example.com,South,Education,Small,21,Website,Professional,4,3,2,5,0,No,35,Vendor B,60900,Closed Lost,0
+D10459,2025-04-24,lead10459@example.com,South,Healthcare,Small,29,Email Campaign,Starter,3,10,5,6,2,Yes,0,,26100,Closed Won,1
+D10384,2025-07-20,lead10384@example.com,West,Manufacturing,Small,48,Referral,Starter,5,3,10,10,0,Yes,4,,38800,Closed Won,1
+D10314,2025-10-16,lead10314@example.com,West,,Large,355,Website,Starter,50,3,11,11,2,No,0,Vendor C,437400,Closed Lost,0
+D10085,2025-01-29,lead10085@example.com,North,Retail,Large,902,Social Media,Starter,51,2,3,7,0,Yes,10,Vendor A,408600,Closed Won,1
+D10575,2025-04-12,lead10575@example.com,North,Manufacturing,Small,12,Trade Show,Starter,3,4,2,5,0,Yes,14,,20800,Closed Won,1
+D10137,2025-09-13,lead10137@example.com,South,Education,Medium,155,Cold Call,Enterprise,11,4,2,8,0,No,14,Vendor A,316600,Closed Lost,0
+D10112,2025-09-04,lead10112@example.com,South,Manufacturing,Small,24,Social Media,Starter,3,12,8,1,1,No,14,Vendor A,21100,Closed Lost,0
+D10195,2025-10-15,lead10195@example.com,East,Retail,Medium,58,Trade Show,Professional,9,8,4,1,1,Yes,11,,128000,Closed Lost,0
+D10179,2025-07-28,lead10179@example.com,West,Healthcare,Medium,176,Email Campaign,Enterprise,41,5,5,6,2,Yes,6,,1136100,Closed Lost,0
+D10877,2025-08-28,lead10877@example.com,West,Manufacturing,Medium,97,Referral,Professional,12,5,6,4,1,Yes,14,Vendor B,164500,Closed Won,1
+D10497,2025-11-01,lead10497@example.com,South,Finance,Large,818,Website,Enterprise,43,2,4,6,0,Yes,2,,1291200,Closed Lost,0
+D10130,2025-11-27,lead10130@example.com,South,Finance,Small,44,Website,Enterprise,11,5,13,6,3,Yes,2,,308300,Closed Won,1
+D10338,2025-02-13,lead10338@example.com,South,Retail,Large,279,Social Media,Professional,35,6,10,1,0,No,15,Vendor A,762300,Closed Lost,0
+D10609,2025-06-29,lead10609@example.com,South,Education,Small,41,Social Media,Starter,4,1,3,4,0,No,28,Vendor C,38900,Closed Lost,0
+D10125,2025-09-23,lead10125@example.com,South,Retail,Medium,190,Website,Professional,25,5,11,6,3,Yes,20,Vendor C,292500,Closed Won,1
+D10949,2025-11-21,lead10949@example.com,North,Retail,Medium,236,Social Media,Enterprise,17,0,9,4,1,Yes,1,,376800,Closed Won,1
+D10227,2025-10-26,lead10227@example.com,West,Finance,Medium,164,Website,Professional,26,6,9,5,2,No,10,,341000,Closed Lost,0
+D10269,2025-01-25,lead10269@example.com,South,IT,Small,38,Referral,Professional,9,4,14,11,3,No,9,Vendor A,135600,Closed Won,1
+D10965,2025-02-11,lead10965@example.com,South,Finance,Enterprise,2066,Cold Call,Professional,378,19,4,3,1,Yes,3,,6164600,Closed Lost,0
+D10988,2025-09-12,lead10988@example.com,North,Finance,Small,11,Referral,Starter,3,7,5,6,4,Yes,1,,21600,Closed Won,1
+D10104,2025-05-16,lead10104@example.com,South,IT,Small,28,Email Campaign,Starter,3,5,5,1,2,No,3,Vendor C,26000,Closed Lost,0
+D10594,2025-02-10,lead10594@example.com,South,Finance,Small,44,Email Campaign,Starter,10,9,7,5,3,No,12,Vendor A,73800,Closed Won,1
+D10844,2025-06-14,lead10844@example.com,South,Healthcare,Medium,162,Cold Call,Enterprise,28,0,4,6,3,Yes,1,,732800,Closed Lost,0
+D10652,2025-09-30,lead10652@example.com,East,Healthcare,Large,305,Website,Starter,66,17,7,2,1,Yes,10,,425500,Closed Lost,0
+D10228,2025-02-16,lead10228@example.com,East,Manufacturing,Medium,245,Email Campaign,Starter,40,15,9,5,1,No,14,,368200,Closed Lost,0
+D10875,2025-01-03,lead10875@example.com,West,Education,Large,928,Referral,Enterprise,70,6,8,2,0,Yes,10,,1907100,Closed Won,1
+D10302,2025-11-30,lead10302@example.com,East,IT,Enterprise,Unknown,Website,Professional,458,18,7,6,1,Yes,2,,6180500,Closed Lost,0
+D10276,2025-11-04,lead10276@example.com,East,Healthcare,Small,26,Cold Call,Starter,3,4,5,5,0,No,11,,27400,Closed Lost,0
+D10127,2025-04-21,lead10127@example.com,East,IT,Small,27,Social Media,Starter,6,8,6,3,1,Yes,19,,60100,Closed Lost,0
+D10406,2025-03-17,lead10406@example.com,West,IT,Small,29,Website,Professional,3,10,3,6,1,No,33,Vendor A,41100,Closed Lost,0
+D10881,2025-06-05,lead10881@example.com,South,Finance,Large,638,Trade Show,Professional,40,8,11,4,0,No,15,,568600,Closed Lost,0
+D10037,2025-02-27,lead10037@example.com,East,IT,Medium,184,Referral,Professional,24,0,2,6,2,Yes,11,,444600,Closed Lost,0
+D10140,2025-04-25,lead10140@example.com,East,Education,Medium,178,Trade Show,Enterprise,40,4,8,1,2,Yes,2,Vendor B,1068500,Closed Won,1
+D10304,2025-04-27,lead10304@example.com,West,Manufacturing,Medium,165,Cold Call,Professional,41,5,3,2,3,No,12,,738300,Closed Lost,0
+D10268,2025-11-21,lead10268@example.com,West,IT,Small,41,Website,Starter,4,5,8,5,1,No,45,Vendor C,28500,Closed Lost,0
+D10534,2025-07-07,lead10534@example.com,North,IT,Small,32,Email Campaign,Starter,3,2,5,7,0,Yes,8,,35500,Closed Lost,0
+D10546,2025-12-31,lead10546@example.com,South,Manufacturing,Small,25,Email Campaign,Professional,3,10,6,4,1,No,45,,39000,Closed Lost,0
+D10213,2025-04-14,lead10213@example.com,South,Manufacturing,Small,30,Social Media,Professional,4,4,4,3,0,No,55,,60600,Closed Lost,0
+D10469,2025-08-25,lead10469@example.com,North,IT,Small,45,Email Campaign,Starter,11,9,14,13,2,Yes,25,,103900,Closed Won,1
+D10199,2025-10-08,lead10199@example.com,West,Manufacturing,Small,24,Email Campaign,Starter,5,4,6,3,1,Yes,9,,41000,Closed Won,1
+D10528,2025-10-14,lead10528@example.com,West,Manufacturing,Large,722,Trade Show,Enterprise,88,4,11,5,1,Yes,4,,2645100,Closed Won,1
+D10916,2025-09-24,lead10916@example.com,South,Healthcare,Enterprise,4184,Cold Call,Professional,500,14,7,6,1,No,19,Vendor C,7669700,Closed Lost,0
+D10242,2025-08-29,lead10242@example.com,South,Healthcare,Small,36,Social Media,Professional,7,11,4,2,2,No,58,,110800,Closed Lost,0
+D10343,2025-03-06,lead10343@example.com,West,IT,Small,45,Email Campaign,Professional,5,2,4,1,0,No,16,,71000,Closed Lost,0
+D10550,2025-06-07,lead10550@example.com,West,Retail,Medium,175,Website,Professional,37,9,4,6,1,Yes,14,Vendor A,527500,Closed Won,1
+D10387,2025-09-29,lead10387@example.com,South,Retail,Small,16,Website,Starter,3,0,11,11,0,Yes,30,,35100,Closed Lost,0
+D10850,2025-04-17,lead10850@example.com,South,Finance,Small,38,Email Campaign,Starter,7,4,1,0,0,No,8,,91300,Closed Lost,0
+D10207,2025-02-18,lead10207@example.com,South,IT,Small,45,Email Campaign,Starter,5,6,0,2,0,Yes,30,,37000,Closed Lost,0
+D10296,2025-05-15,lead10296@example.com,South,Education,Enterprise,2974,Cold Call,Enterprise,405,21,3,0,1,No,24,Vendor C,10336700,Closed Lost,0
+D10851,2025-12-02,lead10851@example.com,East,Manufacturing,Large,307,Cold Call,Professional,76,6,5,0,3,No,27,,888900,Closed Lost,0
+D10074,2025-07-25,lead10074@example.com,East,IT,Large,678,Social Media,Starter,54,0,8,4,0,Yes,8,,350300,Closed Lost,0
+D10741,2025-11-18,lead10741@example.com,South,Education,Medium,196,Referral,Professional,42,12,5,6,2,Yes,14,,671700,Closed Lost,0
+D10105,2025-05-11,lead10105@example.com,West,Finance,Medium,239,Email Campaign,Professional,44,10,9,7,1,No,5,,683100,Closed Won,1
+D10684,2025-11-28,lead10684@example.com,South,Manufacturing,Small,11,Email Campaign,Starter,3,0,6,5,1,Yes,35,,33300,Closed Lost,0
+D10944,2025-09-02,lead10944@example.com,North,Finance,Large,557,Email Campaign,Professional,41,5,1,4,0,No,19,,467200,Closed Lost,0
+D10953,2025-02-25,lead10953@example.com,West,Finance,Medium,222,Social Media,Professional,44,2,4,7,1,No,8,,688400,Closed Won,1
+D10017,2025-11-10,lead10017@example.com,South,Retail,Small,49,Website,Starter,12,0,3,2,1,No,16,,107900,Closed Lost,0
+D10440,2025-03-06,lead10440@example.com,West,Healthcare,Small,14,Website,Starter,3,,2,4,0,No,13,,31300,Closed Lost,0
+D10092,2025-06-29,lead10092@example.com,East,Healthcare,Small,38,Website,Starter,8,4,6,3,0,Yes,1,,80800,Closed Lost,0
+D10089,2025-06-06,lead10089@example.com,North,Manufacturing,Large,901,Cold Call,Professional,115,5,4,3,2,No,53,,2014800,Closed Lost,0
+D10451,2025-05-27,lead10451@example.com,North,Finance,Medium,146,Cold Call,Professional,22,6,3,4,0,No,23,,474100,Closed Lost,0
+D10103,2025-01-13,lead10103@example.com,West,Education,Small,32,Referral,Professional,7,10,2,6,3,No,11,,94300,Closed Lost,0
+D10239,2025-12-09,lead10239@example.com,East,Manufacturing,Small,10,Website,Starter,3,0,4,7,0,No,2,,25100,Closed Lost,0
+D10717,2025-05-05,lead10717@example.com,West,Manufacturing,Large,704,Email Campaign,Enterprise,111,9,6,4,1,Yes,24,,3184000,Closed Lost,0
+D10247,2025-10-11,lead10247@example.com,West,Retail,Enterprise,3459,Social Media,Enterprise,500,20,9,2,1,Yes,5,,11085700,Closed Won,1
+D10709,2025-07-01,lead10709@example.com,West,Finance,Small,14,Social Media,Starter,3,2,9,3,2,No,13,Vendor C,27900,Closed Lost,0
+D10158,2025-01-09,lead10158@example.com,West,Manufacturing,Small,20,Website,Starter,3,10,9,3,1,Yes,3,,22200,Closed Won,1
+D10480,2025-06-08,lead10480@example.com,North,,Enterprise,2766,Social Media,Professional,500,19,11,16,1,Yes,28,,6364000,Closed Lost,0
+D10646,2025-05-20,lead10646@example.com,South,Finance,Medium,241,Website,Professional,33,11,4,4,1,No,12,,567700,Closed Lost,0
+D10921,2025-09-17,lead10921@example.com,East,IT,Small,33,Cold Call,Professional,7,10,14,4,2,Yes,6,,79300,Closed Lost,0
+D10815,2025-09-04,lead10815@example.com,West,Manufacturing,Large,501,Website,Professional,52,11,10,5,2,Yes,29,,593900,Closed Lost,0
+D10019,2025-02-05,lead10019@example.com,West,IT,Small,13,Website,Starter,3,8,4,2,0,No,38,Vendor B,28800,Closed Lost,0
+D10701,2025-10-08,lead10701@example.com,North,IT,Small,48,Website,Starter,3,7,3,2,0,No,59,,35200,Closed Won,1
+D10122,2025-07-09,lead10122@example.com,East,Education,Small,27,Trade Show,Professional,5,17,7,2,1,No,8,Vendor B,77900,Closed Won,1
+D10827,2025-05-18,lead10827@example.com,South,Retail,Enterprise,3489,Social Media,Enterprise,500,13,4,2,0,No,4,,12400800,Closed Lost,0
+D10700,2025-10-13,lead10700@example.com,North,IT,Medium,130,Social Media,Professional,10,4,11,6,1,No,13,Vendor A,195800,Closed Lost,0
+D10275,2025-12-10,lead10275@example.com,North,Manufacturing,Medium,143,Social Media,Starter,34,3,16,9,3,Yes,24,Vendor A,354400,Closed Lost,0
+D10434,2025-04-09,lead10434@example.com,South,Education,Small,45,Social Media,Professional,10,9,9,4,4,Yes,8,Vendor C,148500,Closed Won,1
+D10888,2025-07-01,lead10888@example.com,East,Retail,Small,46,Cold Call,Starter,7,9,6,2,1,No,2,,67900,Closed Lost,0
+D10312,2025-02-16,lead10312@example.com,South,Manufacturing,Enterprise,4688,Cold Call,Enterprise,500,23,7,5,2,Yes,19,Vendor C,10039000,Closed Won,1
+D10761,2025-03-09,lead10761@example.com,North,Retail,Medium,135,Website,Starter,10,10,4,4,0,No,1,,85500,Closed Lost,0
+D10826,2025-11-27,lead10826@example.com,West,IT,Medium,154,Website,Enterprise,17,12,11,7,2,Yes,5,,383800,Closed Lost,0
+D10547,2025-10-09,lead10547@example.com,West,Finance,Small,14,Trade Show,Starter,3,2,3,5,1,Yes,26,,30100,Closed Lost,0
+D10182,2025-12-02,lead10182@example.com,North,IT,Small,41,Social Media,Starter,9,0,3,6,0,No,5,,93600,Closed Lost,0
+D10185,2025-04-04,lead10185@example.com,North,Healthcare,Medium,237,Cold Call,Professional,44,10,11,4,3,Yes,5,,718300,Closed Won,1
+D10407,2025-11-15,lead10407@example.com,East,IT,Small,42,Website,Starter,9,5,3,0,1,No,6,Vendor C,97300,Closed Lost,0
+D10607,2025-09-24,lead10607@example.com,South,IT,Medium,204,Trade Show,Starter,40,4,8,5,2,Yes,9,,470700,Closed Won,1
+D10693,2025-10-12,lead10693@example.com,West,Retail,Medium,234,Cold Call,Professional,56,9,7,8,4,Yes,20,,790100,Closed Won,1
+D10521,2025-01-23,lead10521@example.com,South,IT,Small,29,Cold Call,Professional,3,7,3,7,0,Yes,18,,45800,Closed Lost,0
+D10381,2025-07-19,lead10381@example.com,East,Healthcare,Medium,198,Website,Enterprise,32,7,6,9,0,No,42,Vendor C,616900,Closed Lost,0
+D10411,2025-08-28,lead10411@example.com,North,Manufacturing,Small,50,Website,Professional,8,7,3,2,0,Yes,26,,137600,Closed Won,1
+D10635,2025-10-15,lead10635@example.com,East,IT,Large,736,Trade Show,Professional,100,6,4,8,2,No,31,,1542700,Closed Lost,0
+D10370,2025-04-11,lead10370@example.com,East,IT,Enterprise,2764,Cold Call,Enterprise,500,20,4,3,1,No,30,,9105000,Closed Lost,0
+D10805,2025-07-23,lead10805@example.com,East,Finance,Small,29,Referral,Starter,5,7,4,2,0,No,39,,36300,Closed Lost,0
+D10974,2025-01-05,lead10974@example.com,North,Manufacturing,Enterprise,4152,Website,Professional,355,10,2,3,1,No,7,,5927300,Closed Lost,0
+D10749,2025-04-03,lead10749@example.com,West,Healthcare,Small,22,Referral,Professional,3,6,14,7,5,No,14,,38100,Closed Won,1
+D10079,2025-01-02,lead10079@example.com,East,IT,Medium,184,Website,Starter,10,7,3,5,1,No,1,,84600,Closed Lost,0
+D10574,2025-09-28,lead10574@example.com,North,IT,Large,659,Website,Enterprise,117,5,11,3,2,No,7,,2812300,Closed Won,1
+D10638,2025-02-05,lead10638@example.com,West,Education,Medium,209,Email Campaign,Professional,17,10,12,10,5,Yes,2,,310000,Closed Won,1
+D10608,2025-07-14,lead10608@example.com,West,Healthcare,Small,44,Website,Starter,9,1,9,8,1,Yes,5,,82700,Closed Won,1
+D10789,2025-01-24,lead10789@example.com,West,Finance,Large,334,Email Campaign,Starter,71,7,3,8,1,Yes,1,,642700,Closed Won,1
+D10981,2025-01-09,lead10981@example.com,East,Finance,Large,804,Social Media,Professional,195,12,3,5,2,No,16,Vendor A,3112700,Closed Lost,0
+D10822,2025-03-20,lead10822@example.com,West,Education,Medium,223,Cold Call,Starter,34,2,6,5,1,No,1,,299600,Closed Lost,0
+D10915,2025-12-29,lead10915@example.com,South,IT,Small,22,Email Campaign,Professional,3,6,11,7,1,No,4,,30700,Closed Lost,0
+D10417,2025-11-11,lead10417@example.com,North,Manufacturing,Large,763,Email Campaign,Enterprise,149,9,4,10,4,Yes,1,Vendor C,3475700,Closed Lost,0
+D10738,2025-12-29,lead10738@example.com,West,IT,Small,33,Website,Professional,8,8,7,6,1,Yes,9,,128600,Closed Won,1
+D10562,2025-10-03,lead10562@example.com,South,IT,Large,527,Website,Starter,104,5,6,6,2,Yes,69,,724900,Closed Lost,0
+D10068,2025-08-10,lead10068@example.com,South,IT,Large,935,Referral,Enterprise,67,2,1,6,1,No,1,,1846300,Closed Lost,0
+D10537,2025-11-19,lead10537@example.com,South,Finance,Enterprise,3204,Trade Show,Enterprise,176,15,5,2,0,No,60,,4034600,Closed Lost,0
+D10078,2025-11-25,lead10078@example.com,West,IT,Small,48,Cold Call,Starter,4,5,2,2,1,Yes,25,Vendor C,26400,Closed Won,1
+D10106,2025-06-03,lead10106@example.com,North,Retail,Small,30,Cold Call,Starter,7,7,7,9,2,No,25,Vendor C,43600,Closed Lost,0
+D10144,2025-06-02,lead10144@example.com,East,Finance,Small,31,Referral,Professional,6,15,2,7,4,Yes,0,,107600,Closed Won,1
+D10821,2025-11-12,lead10821@example.com,East,Finance,Small,13,Website,Enterprise,3,2,8,4,1,No,47,,86000,Closed Lost,0
+D10639,2025-02-16,lead10639@example.com,East,Retail,Small,17,Website,Professional,3,6,3,7,1,Yes,1,Vendor A,39100,Closed Won,1
+D10560,2025-05-31,lead10560@example.com,East,IT,Medium,246,Cold Call,Professional,47,7,4,8,1,Yes,20,,920700,Closed Lost,0
+D10756,2025-05-12,lead10756@example.com,East,IT,Small,17,Social Media,Starter,3,0,3,3,0,No,5,,26200,Closed Won,1
+D10691,2025-10-13,lead10691@example.com,East,IT,Small,45,Website,Starter,4,6,5,2,2,No,2,,36200,Closed Lost,0
+D10859,2025-03-06,lead10859@example.com,South,IT,Small,26,Email Campaign,Enterprise,3,13,2,3,0,No,26,Vendor A,59700,Closed Lost,0
+D10977,2025-08-23,lead10977@example.com,East,Retail,Small,12,Cold Call,Professional,3,2,2,4,1,No,37,Vendor C,53400,Closed Lost,0
+D10861,2025-09-01,lead10861@example.com,South,IT,Large,875,Email Campaign,Enterprise,177,14,8,3,3,Yes,16,,4974500,Closed Lost,0
+D10736,2025-02-04,lead10736@example.com,North,Manufacturing,Large,690,Email Campaign,Professional,96,9,6,8,2,Yes,27,,1652800,Closed Lost,0
+D10954,2025-10-30,lead10954@example.com,East,Finance,Enterprise,1760,Trade Show,Enterprise,381,10,2,3,1,No,10,,8787800,Closed Lost,0
+D10491,2025-05-11,lead10491@example.com,South,IT,Large,406,Social Media,Enterprise,35,8,10,10,1,Yes,2,,1294500,Closed Lost,0
+D10986,2025-10-04,lead10986@example.com,North,Retail,Large,465,Referral,Enterprise,82,12,4,11,0,No,18,,2133300,Closed Lost,0
+D10835,2025-12-03,lead10835@example.com,East,Healthcare,Medium,124,Website,Starter,9,8,2,2,0,No,29,,69600,Closed Lost,0
+D10606,2025-01-04,lead10606@example.com,North,Manufacturing,Medium,244,Email Campaign,Professional,26,2,2,1,1,No,15,,474900,Closed Lost,0
+D10364,2025-09-20,lead10364@example.com,East,Manufacturing,Medium,205,Cold Call,Starter,21,8,6,7,1,No,58,Vendor C,160500,Closed Lost,0
+D10070,2025-05-06,lead10070@example.com,East,Retail,Large,760,Cold Call,Professional,59,9,6,4,2,No,3,,978300,Closed Lost,0
+D10549,2025-02-08,lead10549@example.com,East,Manufacturing,Large,499,Email Campaign,Enterprise,91,2,2,1,0,Yes,13,,2166800,Closed Lost,0
+D10161,2025-12-24,lead10161@example.com,West,Finance,Medium,79,Cold Call,Starter,4,15,1,4,0,No,51,,30700,Closed Lost,0
+D10012,2025-10-16,lead10012@example.com,South,Manufacturing,Small,37,Website,Starter,9,5,4,2,3,Yes,1,,74400,Closed Won,1
+D10145,2025-03-11,lead10145@example.com,North,IT,Small,39,Referral,Professional,4,3,1,6,0,No,28,Vendor C,74600,Closed Lost,0
+D10518,2025-12-23,lead10518@example.com,South,Manufacturing,Small,23,Email Campaign,Professional,5,0,10,0,1,No,20,Vendor B,88400,Closed Lost,0
+D10428,2025-06-01,lead10428@example.com,South,IT,Medium,75,Website,Professional,18,9,6,9,1,No,48,,339400,Closed Lost,0
+D10640,2025-02-01,lead10640@example.com,West,Retail,Small,18,Referral,Professional,3,1,7,2,1,No,38,Vendor B,53400,Closed Lost,0
+D10177,2025-06-20,lead10177@example.com,West,Retail,Small,10,Website,Starter,3,4,2,3,0,No,15,,25600,Closed Lost,0
+D10441,2025-02-22,lead10441@example.com,North,IT,Small,12,Email Campaign,Starter,3,5,9,9,1,Yes,9,,35100,Closed Lost,0
+D10522,2025-12-27,lead10522@example.com,South,Education,Small,40,Website,Starter,9,5,3,1,0,No,19,,86000,Closed Lost,0
+D10862,2025-08-08,lead10862@example.com,West,Finance,Medium,241,Referral,Starter,24,5,4,2,0,No,29,,217800,Closed Lost,0
+D10932,2025-02-18,lead10932@example.com,West,IT,Small,35,Website,Starter,3,11,10,4,2,No,19,,22700,Closed Lost,0
+D10689,2025-03-31,lead10689@example.com,South,IT,Small,16,Cold Call,Starter,3,1,4,2,2,No,13,,30400,Closed Lost,0
+D10232,2025-01-12,lead10232@example.com,West,IT,Small,49,Social Media,Starter,11,4,10,9,1,Yes,17,,91600,Closed Won,1
+D10211,2025-05-03,lead10211@example.com,South,IT,Small,35,Email Campaign,Starter,9,12,12,6,1,No,36,,77700,Closed Lost,0
+D10641,2025-05-15,lead10641@example.com,West,Manufacturing,Large,425,Trade Show,Professional,66,9,10,9,0,Yes,9,Vendor B,1094400,Closed Won,1
+D10144,2025-06-02,lead10144@example.com,East,Finance,Small,31,Referral,Professional,6,15,2,7,4,Yes,0,,107600,Closed Won,1
+D10754,2025-11-22,lead10754@example.com,North,IT,Medium,180,Email Campaign,Starter,40,0,3,5,2,No,14,,408000,Closed Lost,0
+D10520,2025-07-23,lead10520@example.com,West,Education,Small,31,Trade Show,Enterprise,8,10,7,7,2,Yes,30,,255900,Closed Lost,0
+D10439,2025-10-16,lead10439@example.com,North,Manufacturing,Large,905,Trade Show,Professional,178,15,8,8,0,No,13,,2371100,Closed Won,1
+D10299,2025-10-06,lead10299@example.com,South,IT,Small,40,Website,Starter,5,6,2,5,2,Yes,12,,37000,Closed Lost,0
+D10429,2025-09-12,lead10429@example.com,West,Retail,Small,27,Email Campaign,Starter,3,12,0,4,1,Yes,36,,31100,Closed Lost,0
+D10613,2025-01-16,lead10613@example.com,South,IT,Enterprise,1955,Social Media,Professional,471,18,5,7,2,Yes,22,,6687800,Closed Lost,0
+D10919,2025-11-15,lead10919@example.com,North,Healthcare,Large,828,Cold Call,Professional,204,11,3,5,3,Yes,7,,2962300,Closed Lost,0
+D10927,2025-01-13,lead10927@example.com,North,Education,Enterprise,3458,Referral,Enterprise,461,17,12,13,1,Yes,5,,8959300,Closed Lost,0
+D10009,2025-08-23,lead10009@example.com,West,Manufacturing,Large,735,Trade Show,Professional,116,11,11,4,0,Yes,33,,1960900,Closed Lost,0
+D10157,2025-04-09,lead10157@example.com,West,IT,Medium,119,Cold Call,Starter,28,5,2,4,0,No,49,Vendor A,253500,Closed Lost,0
+D10540,2025-07-17,lead10540@example.com,East,Retail,Small,41,Social Media,Professional,8,6,4,4,1,Yes,8,,122500,Closed Lost,0
+D10507,2025-01-03,lead10507@example.com,West,IT,Medium,73,Website,Professional,5,1,8,6,0,No,90,,82200,Closed Lost,0
+D10437,2025-06-17,lead10437@example.com,South,Retail,Small,37,Trade Show,Professional,3,8,5,3,3,Yes,20,,50500,Closed Lost,0
+D10267,2025-06-21,lead10267@example.com,West,Education,Small,38,Trade Show,Professional,7,9,5,6,1,Yes,1,,88900,Closed Lost,0
+D10462,2025-01-06,lead10462@example.com,North,Manufacturing,Small,31,Cold Call,Professional,8,7,4,2,0,No,12,Vendor A,147900,Closed Lost,0
+D10577,2025-04-23,lead10577@example.com,North,Healthcare,Medium,218,Email Campaign,Professional,15,3,10,3,1,Yes,12,Vendor C,314200,Closed Lost,0
+D10339,2025-09-10,lead10339@example.com,South,Finance,Enterprise,2569,Email Campaign,Professional,205,14,7,3,0,No,17,Vendor B,2675600,Closed Lost,0
+D10256,2025-10-27,lead10256@example.com,West,Retail,Large,Unknown,Cold Call,Professional,138,3,4,4,2,Yes,6,,2868400,Closed Lost,0
+D10799,2025-09-15,lead10799@example.com,South,IT,Medium,210,Website,Professional,32,9,4,7,2,Yes,21,,362200,Closed Lost,0
+D10841,2025-06-25,lead10841@example.com,North,IT,Small,31,Cold Call,Professional,4,9,5,8,0,No,14,Vendor C,56600,Closed Lost,0
+D10666,2025-05-26,lead10666@example.com,South,Education,Small,30,Social Media,Starter,5,2,2,7,0,No,2,,55700,Closed Lost,0
+D10561,2025-06-04,lead10561@example.com,South,Retail,Large,420,Website,Professional,70,7,3,2,0,No,4,,1022100,Closed Lost,0
+D10209,2025-02-22,lead10209@example.com,West,Retail,Medium,115,Social Media,Professional,8,6,2,1,1,No,47,Vendor C,142400,Closed Lost,0
+D10288,2025-05-09,lead10288@example.com,East,Education,Small,19,Social Media,Professional,4,6,9,7,1,No,9,,61100,Closed Lost,0
+D10002,2025-03-07,lead10002@example.com,West,Retail,Medium,Unknown,Referral,Enterprise,12,7,7,3,1,Yes,7,,355300,Closed Won,1
+D10342,2025-03-17,lead10342@example.com,North,Retail,Large,332,Website,Enterprise,50,8,8,7,1,Yes,15,,1356100,Closed Lost,0
+D10270,2025-03-20,lead10270@example.com,East,Education,Medium,193,Email Campaign,Professional,47,3,7,0,1,No,76,,698400,Closed Lost,0
+D10266,2025-09-29,lead10266@example.com,West,Finance,Small,28,Referral,Professional,3,1,9,4,0,No,42,Vendor B,50300,Closed Lost,0
+D10808,2025-01-13,lead10808@example.com,West,Education,Small,29,Cold Call,Starter,5,6,11,6,3,Yes,39,,35800,Closed Lost,0
+D10814,2025-04-26,lead10814@example.com,North,Retail,Large,883,Website,Professional,58,12,6,5,0,No,22,,747100,Closed Lost,0
+D10096,2025-03-10,lead10096@example.com,South,IT,Small,16,Email Campaign,Professional,3,10,5,5,0,No,4,,46800,Closed Lost,0
+D10959,2025-07-01,lead10959@example.com,South,IT,Small,32,Website,Starter,8,10,4,5,1,Yes,9,,52800,Closed Won,1
+D10043,2025-02-03,lead10043@example.com,South,Manufacturing,Large,990,Website,Professional,68,11,4,4,2,Yes,12,,1365300,Closed Lost,0
+D10869,2025-06-13,lead10869@example.com,North,Retail,Medium,188,Website,Professional,29,15,7,6,3,No,1,,414400,Closed Lost,0
+D10051,2025-12-28,lead10051@example.com,West,Manufacturing,Small,36,Email Campaign,Enterprise,7,11,11,6,1,No,6,,171000,Closed Lost,0
+D10966,2025-03-06,lead10966@example.com,North,IT,Small,11,Cold Call,Professional,3,7,7,5,1,No,3,,58500,Closed Lost,0
+D10629,2025-08-21,lead10629@example.com,West,Finance,Small,49,Email Campaign,Starter,12,11,3,6,2,No,57,,75800,Closed Lost,0
+D10046,2025-08-31,lead10046@example.com,East,Finance,Medium,130,Website,Professional,26,7,1,1,1,No,1,,385200,Closed Lost,0
+D10162,2025-04-13,lead10162@example.com,North,IT,Enterprise,1139,Trade Show,Enterprise,220,,5,2,0,No,3,,5783500,Closed Lost,0
+D10728,2025-10-13,lead10728@example.com,West,Manufacturing,Small,25,Website,Starter,3,12,2,1,0,No,12,Vendor B,21300,Closed Lost,0
+D10630,2025-11-09,lead10630@example.com,North,Finance,Small,45,Email Campaign,Starter,4,0,5,6,1,Yes,42,,34000,Closed Lost,0
+D10289,2025-05-16,lead10289@example.com,West,Healthcare,Small,13,Website,Enterprise,3,6,6,6,3,No,9,,74400,Closed Lost,0
+D10590,2025-09-30,lead10590@example.com,North,IT,Enterprise,3587,Email Campaign,Professional,493,13,7,7,2,No,30,Vendor C,6169400,Closed Won,1
+D10885,2025-08-13,lead10885@example.com,South,IT,Large,299,Social Media,Professional,70,14,0,4,1,Yes,5,Vendor C,1199300,Closed Lost,0
+D10943,2025-06-05,lead10943@example.com,South,IT,Small,23,Website,Starter,5,1,5,5,1,Yes,2,,39800,Closed Won,1
+D10576,2025-12-26,lead10576@example.com,East,IT,Small,20,Social Media,Starter,3,0,4,2,0,No,5,,32200,Closed Won,1
+D10316,2025-06-04,lead10316@example.com,West,Finance,Small,40,Referral,Professional,6,8,6,5,0,Yes,1,,115300,Closed Won,1
+D10231,2025-05-02,lead10231@example.com,West,Healthcare,Enterprise,1594,Cold Call,Professional,190,18,5,3,1,No,40,,3410000,Closed Lost,0
+D10699,2025-08-15,lead10699@example.com,East,Finance,Medium,205,Referral,Professional,50,10,2,3,0,No,15,,803200,Closed Lost,0
+D10818,2025-01-28,lead10818@example.com,West,IT,Medium,193,Referral,Professional,24,1,7,5,0,No,3,,380400,Closed Lost,0
+D10712,2025-08-30,lead10712@example.com,East,,Small,48,Referral,Starter,6,5,9,6,3,No,18,,57500,Closed Won,1
+D10077,2025-06-03,lead10077@example.com,East,Manufacturing,Small,10,Email Campaign,Starter,3,11,5,7,2,No,3,,25600,Closed Lost,0
+D10634,2025-05-26,lead10634@example.com,West,Retail,Small,30,Trade Show,Starter,4,4,4,2,0,Yes,14,,35800,Closed Lost,0
+D10964,2025-05-26,lead10964@example.com,West,Healthcare,Small,19,Referral,Professional,4,2,7,5,2,No,16,,84400,Closed Lost,0
+D10248,2025-04-27,lead10248@example.com,South,Finance,Small,41,Social Media,Starter,6,9,4,7,0,No,18,,47600,Closed Lost,0
+D10477,2025-09-19,lead10477@example.com,South,IT,Small,11,Social Media,Professional,3,3,8,6,1,Yes,10,Vendor A,47400,Closed Won,1
+D10671,2025-10-30,lead10671@example.com,North,IT,Large,989,Trade Show,Enterprise,244,13,3,4,0,No,9,Vendor B,7073000,Closed Lost,0
+D10086,2025-04-06,lead10086@example.com,East,IT,Small,21,Cold Call,Professional,4,7,8,10,2,Yes,1,Vendor B,65100,Closed Won,1
+D10470,2025-06-27,lead10470@example.com,North,Education,Medium,75,Trade Show,Enterprise,14,,7,13,2,Yes,7,,334600,Closed Lost,0
+D10226,2025-09-02,lead10226@example.com,North,Retail,Medium,193,Website,Starter,19,9,10,3,2,Yes,11,Vendor B,188800,Closed Won,1
+D10775,2025-04-04,lead10775@example.com,West,IT,Medium,126,Website,Professional,24,6,4,5,0,No,18,,441400,Closed Lost,0
+D10332,2025-01-16,lead10332@example.com,East,Finance,Small,47,Email Campaign,Starter,12,9,2,5,0,Yes,16,,98100,Closed Lost,0
+D10234,2025-01-31,lead10234@example.com,East,Education,Medium,94,Trade Show,Starter,15,1,7,3,1,No,42,,162000,Closed Lost,0
+D10589,2025-02-24,lead10589@example.com,South,IT,Small,36,Email Campaign,Starter,9,10,10,9,3,Yes,12,Vendor C,98300,Closed Won,1
+D10476,2025-09-05,lead10476@example.com,South,Finance,Small,50,Referral,Professional,6,5,1,4,1,Yes,15,,99000,Closed Lost,0
+D10883,2025-07-22,lead10883@example.com,East,IT,Small,24,Website,Professional,3,2,4,3,0,No,6,,46200,Closed Won,1
+D10863,2025-09-23,lead10863@example.com,South,Education,Small,33,Website,Professional,7,1,6,10,2,No,37,Vendor A,99200,Closed Lost,0
+D10600,2025-09-16,lead10600@example.com,South,IT,Medium,100,Referral,Enterprise,8,3,2,2,0,No,9,Vendor C,193400,Closed Lost,0
+D10422,2025-03-17,lead10422@example.com,North,IT,Small,14,Trade Show,Starter,3,1,3,6,2,No,12,,31600,Closed Lost,0
+D10688,2025-08-25,lead10688@example.com,East,IT,Medium,91,Trade Show,Professional,13,6,2,2,1,No,5,Vendor A,228900,Closed Lost,0
+D10183,2025-03-04,lead10183@example.com,South,Retail,Medium,231,Email Campaign,Starter,20,9,1,4,1,No,6,,144900,Closed Lost,0
+D10618,2025-06-17,lead10618@example.com,West,IT,Enterprise,2735,Social Media,Professional,500,19,9,5,0,No,17,,7592000,Closed Lost,0
+D10333,2025-07-19,lead10333@example.com,South,Retail,Medium,165,Website,Starter,20,5,9,6,3,Yes,13,,155700,Closed Won,1
+D10439,2025-10-16,lead10439@example.com,North,Manufacturing,Large,905,Trade Show,Professional,178,15,8,8,0,No,13,,2371100,Closed Won,1
+D10050,2025-06-13,lead10050@example.com,North,Education,Medium,188,Website,Starter,19,5,5,3,2,No,1,,199600,Closed Lost,0
+D10006,2025-06-20,lead10006@example.com,North,Education,Large,265,Email Campaign,Enterprise,56,7,6,3,1,No,22,,1565900,Closed Lost,0
+D10530,2025-08-24,lead10530@example.com,South,Manufacturing,Large,854,Website,Professional,201,16,6,13,2,Yes,2,,3115300,Closed Won,1
+D10235,2025-12-05,lead10235@example.com,East,Manufacturing,Small,44,Website,Starter,4,4,5,4,1,No,53,,40000,Closed Lost,0
+D10487,2025-04-12,lead10487@example.com,West,IT,Medium,97,Email Campaign,Professional,15,7,4,4,0,No,22,,242600,Closed Lost,0
+D10897,2025-12-29,lead10897@example.com,North,Healthcare,Small,36,Referral,Professional,3,2,5,6,0,No,2,Vendor C,52300,Closed Lost,0
+D10498,2025-02-12,lead10498@example.com,West,IT,Large,624,Social Media,Enterprise,66,6,5,2,2,No,2,,1684500,Closed Lost,0
+D10891,2025-11-13,lead10891@example.com,South,IT,Medium,168,Referral,Enterprise,27,12,6,2,1,Yes,2,,905600,Closed Lost,0
+D10107,2025-09-29,lead10107@example.com,South,Retail,Small,48,Cold Call,Starter,5,10,4,1,1,No,9,,41700,Closed Lost,0
+D10444,2025-06-29,lead10444@example.com,East,Healthcare,Small,25,Email Campaign,Starter,3,7,1,4,0,No,14,,29100,Closed Lost,0
+D10489,2025-07-19,lead10489@example.com,East,Finance,Medium,58,Email Campaign,Professional,12,8,5,4,0,No,14,Vendor A,247200,Closed Lost,0
+D10647,2025-12-16,lead10647@example.com,South,IT,Medium,246,Website,Enterprise,36,7,11,7,1,Yes,6,Vendor C,1101900,Closed Lost,0
+D10013,2025-09-15,lead10013@example.com,South,IT,Medium,244,Email Campaign,Professional,39,5,7,6,0,No,16,Vendor C,460900,Closed Lost,0
+D10739,2025-06-19,lead10739@example.com,North,IT,Small,17,Website,Starter,3,5,5,3,0,No,33,,27400,Closed Lost,0
+D10727,2025-11-02,lead10727@example.com,South,Retail,Medium,238,Trade Show,Enterprise,24,8,1,2,2,No,15,,595100,Closed Lost,0
+D10191,2025-01-29,lead10191@example.com,South,Manufacturing,Medium,245,Website,Professional,25,1,0,1,1,No,22,,468100,Closed Lost,0
+D10938,2025-01-02,lead10938@example.com,West,Retail,Small,11,Cold Call,Enterprise,3,5,3,1,1,Yes,46,Vendor B,92800,Closed Lost,0
+D10833,2025-11-29,lead10833@example.com,North,Education,Small,38,Trade Show,Starter,3,6,1,2,1,No,3,,30400,Closed Lost,0
+D10283,2025-07-11,lead10283@example.com,East,Retail,Large,847,Cold Call,Professional,148,6,4,4,0,Yes,6,,1875200,Closed Lost,0
+D10030,2025-07-08,lead10030@example.com,East,Education,Medium,78,Website,Professional,8,2,4,6,1,No,78,,122500,Closed Lost,0
+D10170,2025-01-05,lead10170@example.com,South,Education,Enterprise,4888,Website,Professional,500,16,6,5,0,No,34,Vendor C,5999600,Closed Lost,0
+D10181,2025-04-21,lead10181@example.com,South,Healthcare,Medium,122,Email Campaign,Professional,24,8,5,2,3,Yes,8,,337500,Closed Lost,0
+D10101,2025-06-14,lead10101@example.com,North,Finance,Enterprise,1377,Trade Show,Professional,165,8,4,4,0,No,30,Vendor A,2079300,Closed Lost,0
+D10198,2025-03-27,lead10198@example.com,East,Retail,Enterprise,1870,Website,Enterprise,135,9,10,6,3,Yes,7,,4282500,Closed Won,1
+D10496,2025-01-28,lead10496@example.com,East,Manufacturing,Enterprise,2116,Referral,Enterprise,212,6,6,1,1,Yes,11,,5251300,Closed Lost,0
+D10722,2025-08-29,lead10722@example.com,South,IT,Small,41,Website,Starter,6,3,4,5,0,Yes,21,,38800,Closed Won,1
+D10648,2025-09-15,lead10648@example.com,West,IT,Enterprise,2843,Website,Enterprise,500,16,5,4,1,No,4,Vendor A,8722600,Closed Lost,0
+D10969,2025-10-25,lead10969@example.com,East,Manufacturing,Large,442,Email Campaign,Professional,59,5,7,2,1,No,31,,1232500,Closed Lost,0
+D10925,2025-10-24,lead10925@example.com,West,Retail,Large,413,Cold Call,Enterprise,62,10,9,8,3,Yes,1,,1293700,Closed Won,1
+D10711,2025-03-29,lead10711@example.com,North,Education,Medium,57,Email Campaign,Enterprise,5,12,2,1,0,Yes,34,,107000,Closed Lost,0
+D10374,2025-09-27,lead10374@example.com,North,Finance,Small,36,Trade Show,Starter,4,7,7,9,4,Yes,1,,39400,Closed Won,1
+D10679,2025-12-10,lead10679@example.com,West,Healthcare,Small,45,Referral,Starter,5,1,1,3,1,No,6,,41900,Closed Lost,0
+D10878,2025-05-31,lead10878@example.com,West,Finance,Medium,231,Email Campaign,Professional,15,6,10,6,2,Yes,6,Vendor B,219200,Closed Lost,0
+D10649,2025-09-09,lead10649@example.com,West,Education,Large,409,Website,Enterprise,40,11,7,2,1,No,71,,919200,Closed Lost,0
+D10798,2025-08-14,lead10798@example.com,South,Education,Small,37,Website,Professional,8,7,7,4,2,Yes,8,Vendor B,136800,Closed Lost,0
+D10848,2025-10-20,lead10848@example.com,North,IT,Small,19,Email Campaign,Professional,3,12,2,3,0,Yes,15,,45400,Closed Won,1
+D10461,2025-08-24,lead10461@example.com,South,IT,Large,585,Website,Enterprise,63,7,2,1,0,No,13,,1473600,Closed Lost,0
+D10414,2025-01-29,lead10414@example.com,West,Manufacturing,Medium,150,Cold Call,Starter,13,12,8,10,0,Yes,9,Vendor B,108100,Closed Lost,0
+D10132,2025-12-28,lead10132@example.com,East,Education,Medium,95,Website,Professional,16,4,4,4,2,Yes,23,,311300,Closed Lost,0
+D10040,2025-03-24,lead10040@example.com,West,IT,Medium,149,Cold Call,Starter,24,8,3,3,1,Yes,1,Vendor C,207000,Closed Lost,0
+D10435,2025-05-25,lead10435@example.com,East,IT,Large,858,Social Media,Professional,188,8,3,2,1,No,19,,3761500,Closed Lost,0
+D10216,2025-11-09,lead10216@example.com,South,Healthcare,Large,514,Cold Call,Enterprise,118,10,4,7,3,Yes,42,,3713200,Closed Lost,0
+D10556,2025-02-09,lead10556@example.com,West,Finance,Large,476,Cold Call,Enterprise,99,6,5,3,0,Yes,3,,2193500,Closed Lost,0
+D10567,2025-09-13,lead10567@example.com,West,Manufacturing,Large,901,Email Campaign,Enterprise,102,0,6,3,0,No,12,,3013400,Closed Lost,0
+D10763,2025-03-04,lead10763@example.com,South,Education,Enterprise,4374,Trade Show,Enterprise,270,11,4,8,0,Yes,2,,6353700,Closed Lost,0
+D10475,2025-09-30,lead10475@example.com,West,Retail,Medium,209,Website,Professional,36,13,4,2,1,No,5,Vendor B,496000,Closed Lost,0
+D10457,2025-02-25,lead10457@example.com,South,,Enterprise,1753,Email Campaign,Professional,386,23,11,5,1,No,15,,4608800,Closed Lost,0
+D10812,2025-08-30,lead10812@example.com,West,IT,Small,17,Website,Enterprise,4,5,9,7,2,Yes,0,,107400,Closed Lost,0
+D10261,2025-03-11,lead10261@example.com,North,Finance,Small,Unknown,Email Campaign,Starter,3,0,4,5,1,No,7,,38800,Closed Won,1
+D10817,2025-08-24,lead10817@example.com,West,Manufacturing,Large,955,Email Campaign,Enterprise,122,8,4,1,1,No,5,,3709500,Closed Lost,0
+D10036,2025-05-04,lead10036@example.com,West,Retail,Medium,91,Website,Professional,21,7,7,10,5,Yes,2,Vendor A,295300,Closed Won,1
+D10828,2025-09-09,lead10828@example.com,West,Retail,Enterprise,2984,Social Media,Starter,500,22,4,6,0,No,5,,4850400,Closed Won,1
+D10310,2025-09-01,lead10310@example.com,South,Retail,Small,11,Email Campaign,Professional,3,8,9,5,2,Yes,13,,47700,Closed Won,1
+D10277,2025-12-01,lead10277@example.com,West,IT,Medium,250,Website,Professional,40,11,9,8,2,Yes,1,,479700,Closed Won,1
+D10637,2025-07-20,lead10637@example.com,West,Retail,Small,48,Email Campaign,Starter,9,9,5,1,4,Yes,3,Vendor C,84700,Closed Won,1
+D10655,2025-09-22,lead10655@example.com,South,Healthcare,Enterprise,4212,Email Campaign,Enterprise,286,14,7,0,1,Yes,11,,7546700,Closed Lost,0
+D10623,2025-11-11,lead10623@example.com,North,IT,Small,18,Cold Call,Starter,3,3,3,4,1,No,22,,27300,Closed Lost,0
+D10836,2025-07-25,lead10836@example.com,South,Healthcare,Medium,170,Social Media,Enterprise,19,4,7,4,4,Yes,7,,449100,Closed Lost,0
+D10845,2025-10-29,lead10845@example.com,North,IT,Small,12,Website,Starter,3,8,2,1,3,No,47,,26500,Closed Lost,0
+D10394,2025-11-27,lead10394@example.com,South,IT,Large,322,Website,Professional,62,3,6,4,2,Yes,2,,1302500,Closed Lost,0
+D10934,2025-06-02,lead10934@example.com,West,Finance,Small,18,Social Media,Starter,3,0,12,6,3,Yes,5,,25600,Closed Won,1
+D10108,2025-06-30,lead10108@example.com,West,Manufacturing,Medium,159,Website,Enterprise,24,6,9,5,0,No,16,,868000,Closed Lost,0
+D10940,2025-05-25,lead10940@example.com,North,IT,Small,11,Email Campaign,Starter,3,7,4,8,0,No,5,,30100,Closed Won,1
+D10525,2025-03-26,lead10525@example.com,East,Retail,Medium,169,Trade Show,Professional,31,0,9,2,1,Yes,10,,351700,Closed Won,1
+D10785,2025-04-12,lead10785@example.com,North,Education,Medium,87,Email Campaign,Starter,14,7,9,7,4,No,32,Vendor C,146300,Closed Lost,0
+D10048,2025-01-05,lead10048@example.com,West,Education,Enterprise,1501,Email Campaign,Starter,266,14,5,7,2,No,31,,1882500,Closed Lost,0
+D10204,2025-02-19,lead10204@example.com,South,Healthcare,Medium,207,Social Media,Starter,33,4,4,6,0,No,33,Vendor B,258500,Closed Lost,0
+D10922,2025-11-04,lead10922@example.com,North,Manufacturing,Small,22,Website,Starter,4,6,9,8,0,No,10,,34800,Closed Won,1
+D10632,2025-03-12,lead10632@example.com,North,IT,Enterprise,4965,Website,Enterprise,500,20,8,8,2,Yes,13,,13497400,Closed Won,1
+D10022,2025-12-19,lead10022@example.com,West,Manufacturing,Small,18,Email Campaign,Enterprise,4,0,5,2,1,No,38,,144200,Closed Lost,0
+D10403,2025-09-21,lead10403@example.com,West,IT,Medium,152,Website,Enterprise,12,9,5,4,0,No,0,,357600,Closed Lost,0
+D10084,2025-04-25,lead10084@example.com,North,Finance,Small,29,Cold Call,Starter,3,0,6,5,2,No,15,,31900,Closed Lost,0
+D10131,2025-06-11,lead10131@example.com,East,Retail,Small,46,Website,Professional,5,6,6,10,3,No,13,,81800,Closed Lost,0
+D10416,2025-03-19,lead10416@example.com,West,Healthcare,Small,27,Website,Professional,5,6,3,7,2,No,20,,90600,Closed Lost,0
+D10979,2025-01-04,lead10979@example.com,North,Finance,Small,20,Email Campaign,Starter,3,8,6,6,3,Yes,6,,33200,Closed Won,1
+D10842,2025-01-03,lead10842@example.com,East,IT,Small,14,Website,Starter,3,13,4,4,1,Yes,6,Vendor A,25900,Closed Won,1
+D10742,2025-05-17,lead10742@example.com,North,Retail,Enterprise,2207,Cold Call,Enterprise,308,17,1,3,2,No,28,,7208100,Closed Lost,0
+D10698,2025-02-28,lead10698@example.com,South,Retail,Small,45,Email Campaign,Professional,7,8,13,8,1,Yes,5,,110600,Closed Won,1
+D10287,2025-01-01,lead10287@example.com,East,IT,Medium,59,Cold Call,Professional,14,17,8,7,1,No,11,,225800,Closed Lost,0
+D10124,2025-04-30,lead10124@example.com,West,Manufacturing,Small,26,Trade Show,Starter,3,5,6,3,3,No,43,,24300,Closed Won,1
+D10034,2025-06-13,lead10034@example.com,West,IT,Small,48,Website,Starter,4,0,2,2,1,Yes,8,,42400,Closed Lost,0
+D10971,2025-01-19,lead10971@example.com,West,Healthcare,Medium,116,Website,Starter,13,4,2,4,0,No,90,,140400,Closed Lost,0
+D10517,2025-06-19,lead10517@example.com,East,IT,Medium,56,Website,Professional,11,6,1,1,0,No,12,,147200,Closed Lost,0
+D10020,2025-04-19,lead10020@example.com,North,Finance,Small,Unknown,Email Campaign,Starter,4,11,5,1,0,No,42,,32700,Closed Lost,0
+D10923,2025-06-19,lead10923@example.com,South,Manufacturing,Medium,168,Social Media,Starter,16,0,10,6,1,No,2,,204400,Closed Lost,0
+D10220,2025-04-28,lead10220@example.com,West,Retail,Small,29,Trade Show,Starter,7,3,3,6,0,No,44,,66400,Closed Lost,0
+D10892,2025-03-13,lead10892@example.com,West,Manufacturing,Small,21,Trade Show,Professional,3,0,7,4,2,Yes,17,,46500,Closed Won,1
+D10444,2025-06-29,lead10444@example.com,East,Healthcare,Small,25,Email Campaign,Starter,3,7,1,4,0,No,14,,29100,Closed Lost,0
+D10482,2025-10-11,lead10482@example.com,South,Retail,Small,49,Cold Call,Starter,11,7,9,3,0,No,14,,91200,Closed Lost,0
+D10357,2025-04-20,lead10357@example.com,East,Finance,Medium,89,Website,Professional,17,7,2,3,0,No,23,,231700,Closed Lost,0
+D10662,2025-04-24,lead10662@example.com,North,Finance,Small,27,Referral,Professional,3,9,4,3,1,No,22,Vendor A,51600,Closed Won,1
+D10225,2025-07-25,lead10225@example.com,East,Finance,Large,929,Cold Call,Starter,53,12,4,2,1,Yes,30,Vendor A,426800,Closed Lost,0
+D10760,2025-08-28,lead10760@example.com,East,Education,Large,598,Website,Professional,66,11,6,2,0,No,3,,839900,Closed Lost,0
+D10093,2025-06-22,lead10093@example.com,North,Finance,Medium,102,Trade Show,Professional,17,14,8,4,0,Yes,20,Vendor A,240000,Closed Lost,0
+D10152,2025-08-15,lead10152@example.com,East,IT,Small,36,Cold Call,Professional,8,4,13,1,3,No,11,Vendor A,130800,Closed Lost,0
+D10978,2025-11-02,lead10978@example.com,South,IT,Medium,163,Email Campaign,Enterprise,35,1,8,3,0,No,40,,1176400,Closed Lost,0
+D10318,2025-03-09,lead10318@example.com,West,Manufacturing,Small,27,Website,Starter,4,8,2,1,0,No,10,,34100,Closed Lost,0
+D10449,2025-11-24,lead10449@example.com,East,IT,Medium,98,Website,Professional,11,8,8,1,0,Yes,13,,151600,Closed Lost,0
+D10804,2025-04-03,lead10804@example.com,West,Manufacturing,Small,46,Website,Professional,10,0,8,5,2,Yes,1,,168200,Closed Won,1
+D10746,2025-11-01,lead10746@example.com,East,Healthcare,Large,784,Email Campaign,Enterprise,193,11,7,9,1,No,28,,5351900,Closed Won,1
+D10523,2025-11-10,lead10523@example.com,East,Education,Medium,250,Email Campaign,Enterprise,14,5,4,5,1,No,1,,362100,Closed Lost,0
+D10280,2025-09-09,lead10280@example.com,South,Education,Small,49,Email Campaign,Starter,8,1,6,1,3,No,27,,83700,Closed Lost,0
+D10584,2025-05-09,lead10584@example.com,North,Retail,Large,456,Social Media,Enterprise,36,3,6,5,1,Yes,4,,940500,Closed Lost,0
+D10765,2025-12-17,lead10765@example.com,South,Finance,Enterprise,3171,Email Campaign,Enterprise,465,15,3,3,1,No,2,,13697400,Closed Won,1
+D10605,2025-11-14,lead10605@example.com,West,Healthcare,Enterprise,3905,Email Campaign,Enterprise,269,12,4,8,1,No,6,,6403900,Closed Lost,0
+D10350,2025-12-08,lead10350@example.com,North,Manufacturing,Medium,108,Trade Show,Starter,22,1,3,0,0,No,2,,187200,Closed Won,1
+D10928,2025-07-08,lead10928@example.com,South,Retail,Enterprise,3908,Cold Call,Professional,495,22,6,3,4,No,16,,6167300,Closed Lost,0
+D10375,2025-09-09,lead10375@example.com,North,Healthcare,Large,520,Website,Enterprise,70,12,3,3,1,No,4,,1422500,Closed Lost,0
+D10401,2025-11-06,lead10401@example.com,East,Finance,Small,48,Social Media,Starter,11,8,5,1,2,No,11,,95600,Closed Lost,0
+D10705,2025-02-24,lead10705@example.com,North,Finance,Small,44,Website,Starter,6,2,3,4,1,No,33,Vendor B,49400,Closed Lost,0
+D10258,2025-06-22,lead10258@example.com,North,Retail,Small,43,Cold Call,Professional,7,3,7,3,1,No,59,,102500,Closed Lost,0
+D10945,2025-10-15,lead10945@example.com,South,Finance,Enterprise,1212,Email Campaign,Enterprise,206,5,0,10,0,No,3,,4283200,Closed Lost,0
+D10852,2025-03-26,lead10852@example.com,South,Education,Large,906,Website,Professional,200,15,8,11,2,Yes,4,Vendor B,2918400,Closed Won,1
+D10073,2025-10-18,lead10073@example.com,West,Healthcare,Medium,227,Cold Call,Enterprise,53,0,2,3,1,No,25,,1630600,Closed Lost,0
+D10196,2025-12-01,lead10196@example.com,West,Healthcare,Small,42,Social Media,Starter,4,3,2,3,0,No,19,,31100,Closed Lost,0
+D10484,2025-12-12,lead10484@example.com,South,,Small,49,Social Media,Professional,9,11,7,2,2,No,3,,157100,Closed Lost,0
+D10856,2025-01-22,lead10856@example.com,South,IT,Medium,209,Website,Enterprise,36,0,6,4,0,No,23,,943500,Closed Lost,0
+D10138,2025-09-24,lead10138@example.com,East,Finance,Medium,129,Cold Call,Starter,32,2,1,6,0,No,11,,227000,Closed Lost,0
+D10495,2025-04-26,lead10495@example.com,West,Education,Large,843,Email Campaign,Enterprise,53,3,6,2,0,No,57,,1549500,Closed Lost,0
+D10773,2025-08-15,lead10773@example.com,West,IT,Small,44,Referral,Starter,4,2,1,3,1,No,12,,49900,Closed Lost,0
+D10551,2025-07-25,lead10551@example.com,West,Healthcare,Medium,84,Website,Starter,7,1,7,6,1,Yes,4,Vendor C,60100,Closed Lost,0
+D10463,2025-01-10,lead10463@example.com,East,Retail,Large,290,Cold Call,Enterprise,15,12,5,7,1,No,16,,324100,Closed Lost,0
+D10202,2025-10-25,lead10202@example.com,West,Retail,Medium,82,Email Campaign,Professional,13,8,5,7,0,No,9,,230000,Closed Lost,0
+D10313,2025-03-30,lead10313@example.com,East,Education,Medium,182,Email Campaign,Professional,43,8,1,3,0,No,22,Vendor C,720200,Closed Lost,0
+D10291,2025-03-30,lead10291@example.com,South,IT,Large,770,Referral,Enterprise,117,12,6,7,3,Yes,20,Vendor A,2660400,Closed Won,1
+D10190,2025-08-22,lead10190@example.com,East,Finance,Medium,200,Website,Starter,49,0,4,6,6,Yes,4,,641700,Closed Won,1
+D10764,2025-07-11,lead10764@example.com,South,Retail,Small,15,Referral,Starter,3,0,2,2,1,Yes,5,Vendor B,27800,Closed Won,1
+D10113,2025-10-19,lead10113@example.com,West,,Medium,84,Website,Professional,20,10,1,1,2,No,43,Vendor C,313200,Closed Lost,0
+D10950,2025-04-29,lead10950@example.com,West,IT,Large,930,Trade Show,Starter,107,11,5,6,1,No,17,,866500,Closed Lost,0
+D10184,2025-03-10,lead10184@example.com,South,Finance,Medium,83,Referral,Starter,8,6,7,4,3,Yes,7,,86600,Closed Lost,0
+D10153,2025-04-19,lead10153@example.com,West,IT,Medium,213,Trade Show,Professional,28,1,4,4,1,Yes,7,Vendor A,533500,Closed Won,1
+D10825,2025-02-15,lead10825@example.com,East,Finance,Medium,240,Trade Show,Professional,19,2,6,3,0,No,22,Vendor C,330600,Closed Lost,0
+D10326,2025-03-29,lead10326@example.com,West,Healthcare,Small,33,Email Campaign,Professional,7,9,6,3,0,No,1,Vendor A,109600,Closed Lost,0
+D10704,2025-09-23,lead10704@example.com,South,Healthcare,Medium,222,Website,Enterprise,11,2,5,5,3,No,11,,291200,Closed Lost,0
+D10045,2025-04-09,lead10045@example.com,East,Retail,Small,45,Website,Starter,11,3,3,5,3,Yes,11,,92000,Closed Won,1
+D10445,2025-02-13,lead10445@example.com,South,Finance,Medium,55,Social Media,Enterprise,10,2,5,4,0,Yes,0,,213700,Closed Lost,0
+D10788,2025-05-19,lead10788@example.com,East,Finance,Medium,78,Cold Call,Professional,7,10,4,2,0,No,14,,91300,Closed Lost,0
+D10007,2025-01-30,lead10007@example.com,West,Healthcare,Small,29,Website,Starter,5,1,12,4,3,Yes,3,,49600,Closed Won,1
+D10251,2025-01-29,lead10251@example.com,East,IT,Medium,199,Referral,Starter,31,9,7,7,3,Yes,19,,289100,Closed Won,1
+D10824,2025-11-14,lead10824@example.com,West,IT,Enterprise,3170,Trade Show,Professional,275,19,7,7,1,Yes,16,,3283400,Closed Won,1
+D10076,2025-06-07,lead10076@example.com,West,IT,Large,600,Cold Call,Enterprise,49,1,7,1,1,Yes,22,,1190300,Closed Won,1
+D10513,2025-01-16,lead10513@example.com,West,Retail,Small,15,Website,Starter,4,6,3,6,1,Yes,15,,37100,Closed Lost,0
+D10941,2025-11-18,lead10941@example.com,North,Retail,Medium,97,Referral,Professional,16,2,8,3,2,Yes,50,,229300,Closed Lost,0
+D10392,2025-07-02,lead10392@example.com,North,Manufacturing,Medium,208,Website,Starter,26,5,3,9,2,No,2,Vendor C,262700,Closed Won,1
+D10896,2025-03-22,lead10896@example.com,East,Manufacturing,Small,48,Trade Show,Professional,6,0,6,2,2,Yes,3,,108600,Closed Won,1
+D10433,2025-05-13,lead10433@example.com,North,IT,Large,296,Email Campaign,Enterprise,49,4,2,5,1,Yes,17,Vendor C,1556500,Closed Lost,0
+D10069,2025-03-17,lead10069@example.com,North,Retail,Medium,220,Website,Professional,31,10,9,6,1,Yes,7,,533800,Closed Lost,0
+D10168,2025-02-03,lead10168@example.com,East,Education,Small,50,Email Campaign,Starter,11,12,6,6,0,No,25,Vendor C,106600,Closed Lost,0
+D10905,2025-11-16,lead10905@example.com,East,IT,Enterprise,2041,Social Media,Enterprise,162,0,5,2,1,Yes,29,,4398000,Closed Lost,0
+D10731,2025-07-28,lead10731@example.com,South,Healthcare,Small,27,Social Media,Starter,3,6,4,4,1,Yes,17,,24700,Closed Won,1
+D10555,2025-08-12,lead10555@example.com,West,Retail,Small,10,Website,Starter,3,3,8,4,1,No,14,,35300,Closed Lost,0
+D10367,2025-02-18,lead10367@example.com,East,Finance,Medium,245,Social Media,Enterprise,56,5,5,4,0,No,56,Vendor A,1939600,Closed Lost,0
+D10346,2025-07-27,lead10346@example.com,East,Retail,Small,29,Cold Call,Starter,6,9,2,4,0,No,35,Vendor B,55100,Closed Lost,0
+D10585,2025-04-30,lead10585@example.com,North,Education,Medium,53,Cold Call,Professional,10,6,9,5,1,No,6,,233200,Closed Won,1
+D10536,2025-01-07,lead10536@example.com,East,Finance,Small,50,Social Media,Starter,10,2,1,3,2,No,56,,103700,Closed Lost,0
+D10399,2025-12-30,lead10399@example.com,South,Healthcare,Small,31,Social Media,Starter,6,5,0,2,2,No,12,Vendor A,62800,Closed Lost,0
+D10186,2025-12-10,lead10186@example.com,North,IT,Medium,88,Referral,Professional,18,9,5,3,2,No,9,Vendor C,304500,Closed Won,1
+D10349,2025-01-12,lead10349@example.com,North,Retail,Small,10,Cold Call,Starter,3,0,12,5,2,Yes,6,,33100,Closed Lost,0
+D10616,2025-05-24,lead10616@example.com,North,IT,Medium,104,Website,Professional,8,8,3,5,2,No,42,Vendor A,92700,Closed Lost,0
+D10920,2025-02-04,lead10920@example.com,South,Education,Small,20,Website,Starter,4,6,6,8,3,Yes,2,Vendor C,39400,Closed Won,1
+D10212,2025-01-25,lead10212@example.com,South,IT,Small,33,Social Media,Starter,4,,6,7,1,Yes,8,,38500,Closed Lost,0
+D10580,2025-10-10,lead10580@example.com,West,IT,Small,47,Email Campaign,Starter,11,0,9,4,2,Yes,23,,73400,Closed Lost,0
+D10503,2025-01-11,lead10503@example.com,West,Education,Medium,62,Website,Professional,11,0,5,5,2,Yes,32,,169000,Closed Lost,0
+D10538,2025-11-16,lead10538@example.com,East,Manufacturing,Small,23,Website,Starter,3,3,4,3,0,No,39,Vendor B,26300,Closed Lost,0
+D10197,2025-12-28,lead10197@example.com,North,IT,Small,10,Website,Enterprise,3,6,9,2,1,Yes,53,,72800,Closed Lost,0
+D10176,2025-08-08,lead10176@example.com,South,Education,Small,35,Social Media,Starter,3,6,5,4,0,No,26,,30500,Closed Lost,0
